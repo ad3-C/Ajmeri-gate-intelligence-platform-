@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🗺️ Ajmeri Gate Radial Intelligence - 60 Year Jaipur Vision 2026-2086</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
+:root{--primary:#667eea;--secondary:#764ba2;--success:#28a745;--warning:#ffc107;--danger:#dc3545;--info:#17a2b8;--dark:#2d3748;--light:#f8f9fa;--gold:#ffd700;--gradient:linear-gradient(135deg,#667eea 0%,#764ba2 100%);--wealth-gradient:linear-gradient(135deg,#f093fb 0%,#f5576c 100%);--elite-gradient:linear-gradient(135deg,#fa709a 0%,#fee140 100%);--tech-gradient:linear-gradient(135deg,#30cfd0 0%,#330867 100%);--freedom-gradient:linear-gradient(135deg,#a8edea 0%,#fed6e3 100%);--highway-gradient:linear-gradient(135deg,#f093fb 0%,#f5576c 50%,#fee140 100%);--radial-gradient:radial-gradient(circle,#667eea 0%,#764ba2 50%,#f093fb 100%)}
+body{background:var(--gradient);min-height:100vh;padding:15px;color:#333}
+.container{max-width:1600px;margin:0 auto}
+
+header{text-align:center;color:white;padding:30px 20px;background:rgba(255,255,255,0.1);backdrop-filter:blur(10px);border-radius:20px;margin-bottom:20px;box-shadow:0 8px 32px rgba(0,0,0,0.2);position:relative;overflow:hidden}
+header::before{content:'🕌';position:absolute;font-size:12rem;opacity:0.08;right:-30px;top:-40px;animation:float 10s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-20px) rotate(5deg)}}
+header h1{font-size:2.3rem;margin-bottom:8px;background:linear-gradient(90deg,#fff,var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;position:relative;z-index:1}
+header p{font-size:1rem;opacity:0.95;position:relative;z-index:1}
+.subtitle{font-size:0.85rem;margin-top:8px;opacity:0.8;font-style:italic;position:relative;z-index:1}
+.live-indicator{display:inline-block;padding:5px 14px;background:var(--success);color:white;border-radius:15px;font-size:0.75rem;margin-top:10px;animation:pulse 2s infinite;position:relative;z-index:1}
+@keyframes pulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(40,167,69,0.7)}50%{opacity:0.8;box-shadow:0 0 0 10px rgba(40,167,69,0)}}
+
+.stats-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:20px}
+.stat-card{background:white;padding:12px;border-radius:12px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,0.1);transition:all 0.3s;cursor:pointer;border-top:3px solid var(--primary)}
+.stat-card:hover{transform:translateY(-5px);box-shadow:0 8px 25px rgba(0,0,0,0.15)}
+.stat-card .number{font-size:1.3rem;font-weight:bold;color:var(--primary)}
+.stat-card .label{color:#666;font-size:0.7rem;margin-top:3px}
+.stat-card.green{border-top-color:var(--success)}.stat-card.green .number{color:var(--success)}
+.stat-card.orange{border-top-color:#fd7e14}.stat-card.orange .number{color:#fd7e14}
+.stat-card.gold{border-top-color:var(--gold)}.stat-card.gold .number{color:#b8860b}
+
+.main-nav{background:white;padding:12px;border-radius:15px;margin-bottom:20px;box-shadow:0 4px 15px rgba(0,0,0,0.1);overflow-x:auto}
+.nav-tabs{display:flex;gap:6px;min-width:max-content}
+.nav-tab{padding:9px 14px;background:var(--light);color:var(--dark);border-radius:25px;cursor:pointer;transition:all 0.3s;font-size:0.8rem;font-weight:500;border:2px solid transparent;white-space:nowrap}
+.nav-tab:hover{background:#e9ecef;transform:translateY(-2px)}
+.nav-tab.active{background:var(--gradient);color:white;box-shadow:0 4px 12px rgba(102,126,234,0.4)}
+.nav-tab.radial{background:var(--radial-gradient);color:white}
+.nav-tab.radial.active{box-shadow:0 4px 12px rgba(102,126,234,0.6)}
+.nav-tab.highway{background:var(--highway-gradient);color:white}
+.nav-tab.highway.active{box-shadow:0 4px 12px rgba(240,147,250,0.6)}
+.nav-tab.legacy{background:var(--wealth-gradient);color:white}
+.nav-tab.elite{background:var(--elite-gradient);color:white}
+.nav-tab.tech{background:var(--tech-gradient);color:white}
+.nav-tab.freedom{background:var(--freedom-gradient);color:var(--dark)}
+
+.tab-content{display:none;animation:fadeIn 0.5s}
+.tab-content.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+
+.section-card{background:white;border-radius:15px;padding:25px;margin-bottom:20px;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+.section-card h2{color:var(--primary);margin-bottom:15px;font-size:1.4rem;border-bottom:2px solid #f0f0f0;padding-bottom:10px}
+.section-card h3{color:var(--dark);margin:18px 0 10px;font-size:1.1rem}
+.section-card.radial{background:linear-gradient(135deg,#fff5f7,#fff);border:2px solid var(--primary)}
+.section-card.radial h2{color:var(--primary);border-bottom-color:#e0e0ff}
+.section-card.highway{background:linear-gradient(135deg,#fffbf0,#fff);border:2px solid #fa709a}
+.section-card.highway h2{color:#fa709a;border-bottom-color:#ffe0e6}
+
+/* Radial Map */
+.radial-map{position:relative;width:100%;max-width:700px;height:700px;margin:20px auto;background:radial-gradient(circle,#fff5f7 0%,#ffe0e6 50%,#f093fb33 100%);border-radius:50%;border:3px solid var(--primary);overflow:hidden}
+.radial-center{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80px;height:80px;background:var(--gradient);border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;text-align:center;font-size:0.75rem;box-shadow:0 0 30px rgba(102,126,234,0.6);z-index:10;border:4px solid white}
+.radial-ring{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border:2px dashed rgba(102,126,234,0.3);border-radius:50%}
+.ring-5km{width:200px;height:200px}
+.ring-15km{width:350px;height:350px}
+.ring-30km{width:500px;height:500px}
+.ring-50km{width:650px;height:650px}
+.ring-label{position:absolute;background:white;padding:2px 8px;border-radius:10px;font-size:0.7rem;font-weight:bold;color:var(--primary);border:1px solid var(--primary)}
+.radial-direction{position:absolute;color:var(--dark);font-size:0.75rem;font-weight:bold;background:rgba(255,255,255,0.9);padding:4px 8px;border-radius:8px;border:1px solid var(--primary)}
+.dir-n{top:10px;left:50%;transform:translateX(-50%)}
+.dir-ne{top:60px;right:60px}
+.dir-e{top:50%;right:10px;transform:translateY(-50%)}
+.dir-se{bottom:60px;right:60px}
+.dir-s{bottom:10px;left:50%;transform:translateX(-50%)}
+.dir-sw{bottom:60px;left:60px}
+.dir-w{top:50%;left:10px;transform:translateY(-50%)}
+.dir-nw{top:60px;left:60px}
+.radial-point{position:absolute;background:white;padding:4px 8px;border-radius:8px;font-size:0.7rem;box-shadow:0 2px 8px rgba(0,0,0,0.15);border-left:3px solid var(--primary);cursor:pointer;transition:all 0.3s}
+.radial-point:hover{transform:scale(1.1);box-shadow:0 4px 15px rgba(0,0,0,0.25);z-index:5}
+.radial-point.hot{border-left-color:var(--danger)}
+.radial-point.premium{border-left-color:var(--gold)}
+.radial-point.future{border-left-color:var(--success)}
+
+/* Highway Corridor */
+.highway-corridor{background:linear-gradient(135deg,#fff,#f8f9fa);border-radius:15px;padding:20px;margin:15px 0;border-left:6px solid var(--primary);box-shadow:0 4px 15px rgba(0,0,0,0.1);position:relative;overflow:hidden}
+.highway-corridor::before{content:'';position:absolute;top:0;right:0;width:150px;height:100%;background:linear-gradient(90deg,transparent,rgba(102,126,234,0.05));pointer-events:none}
+.highway-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px;flex-wrap:wrap;gap:10px}
+.highway-title{font-size:1.3rem;font-weight:bold;color:var(--primary);display:flex;align-items:center;gap:10px}
+.highway-badge{padding:4px 12px;border-radius:15px;font-size:0.75rem;font-weight:bold;background:var(--gradient);color:white}
+.highway-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:15px 0}
+.highway-stat{background:white;padding:10px;border-radius:10px;text-align:center;border-top:2px solid var(--primary)}
+.highway-stat .val{font-size:1.1rem;font-weight:bold;color:var(--primary)}
+.highway-stat .lbl{font-size:0.7rem;color:#666;margin-top:3px}
+.highway-timeline{display:flex;gap:8px;overflow-x:auto;padding:10px 0;margin:15px 0}
+.highway-node{min-width:180px;background:white;padding:12px;border-radius:10px;border-top:3px solid var(--primary);box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+.highway-node .dist{font-size:0.75rem;color:#888}
+.highway-node .name{font-weight:bold;color:var(--dark);margin:4px 0;font-size:0.9rem}
+.highway-node .price{font-size:1rem;font-weight:bold;color:var(--success);margin:4px 0}
+.highway-node .roi{font-size:0.8rem;color:var(--primary);font-weight:600}
+.highway-node.hot{border-top-color:var(--danger)}
+.highway-node.premium{border-top-color:var(--gold)}
+.highway-node.future{border-top-color:var(--success)}
+
+/* Distance Analysis */
+.distance-table{width:100%;border-collapse:collapse;margin:15px 0;background:white;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+.distance-table th{background:var(--gradient);color:white;padding:10px;text-align:left;font-size:0.85rem}
+.distance-table td{padding:10px;border-bottom:1px solid #f0f0f0;font-size:0.85rem}
+.distance-table tr:hover{background:#f8f9fa}
+.distance-table .hot{background:#fff0f5;font-weight:bold;color:#c2185b}
+.distance-table .premium{background:#fff9e6;font-weight:bold;color:#856404}
+.distance-table .future{background:#e8f5e9;font-weight:bold;color:#1b5e20}
+
+.insight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px;margin-top:15px}
+.insight-card{background:white;padding:18px;border-radius:12px;border-left:5px solid var(--primary);box-shadow:0 2px 8px rgba(0,0,0,0.08);transition:all 0.3s}
+.insight-card:hover{transform:translateY(-3px);box-shadow:0 6px 15px rgba(0,0,0,0.12)}
+.insight-card.hot{border-left-color:var(--danger)}
+.insight-card.premium{border-left-color:var(--gold)}
+.insight-card.future{border-left-color:var(--success)}
+.insight-card.elite{border-left-color:#fa709a}
+.insight-card.tech{border-left-color:#30cfd0}
+.insight-card h4{color:var(--dark);margin-bottom:8px;font-size:1rem;display:flex;align-items:center;gap:8px}
+.insight-card .metric{font-size:1.3rem;font-weight:bold;margin:6px 0}
+.insight-card.hot .metric{color:var(--danger)}
+.insight-card.premium .metric{color:#b8860b}
+.insight-card.future .metric{color:var(--success)}
+.insight-card.elite .metric{color:#fa709a}
+.insight-card.tech .metric{color:#330867}
+.insight-card p{font-size:0.85rem;color:#555;line-height:1.6}
+
+.property-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;margin-top:15px}
+.property-card{background:linear-gradient(135deg,#fff,#f8f9fa);border-radius:12px;padding:14px;border-left:4px solid var(--primary);box-shadow:0 2px 8px rgba(0,0,0,0.08);transition:all 0.3s}
+.property-card:hover{transform:translateY(-3px);box-shadow:0 6px 15px rgba(0,0,0,0.12)}
+.property-card h4{color:var(--dark);margin-bottom:6px;font-size:1rem}
+.property-meta{font-size:0.8rem;color:#666;margin:3px 0;line-height:1.4}
+.property-price{font-size:1.1rem;font-weight:bold;color:var(--success);margin:6px 0}
+.property-tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.tag{padding:2px 7px;border-radius:8px;font-size:0.65rem;font-weight:600;background:#e9ecef;color:#495057}
+.tag.hot{background:#f8d7da;color:#721c24}
+.tag.premium{background:#fff3cd;color:#856404}
+.tag.future{background:#d4edda;color:#155724}
+.tag.distance{background:#e0f7fa;color:#006064}
+
+.calculator-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px}
+.calc-box{background:linear-gradient(135deg,#f5f7fa,#c3cfe2);border-radius:15px;padding:20px}
+.calc-box.radial{background:linear-gradient(135deg,#fff5f7,#ffe0e6)}
+.calc-box h3{color:var(--dark);margin-bottom:15px;text-align:center}
+.calc-input{margin-bottom:10px}
+.calc-input label{display:block;font-size:0.85rem;color:#555;margin-bottom:4px;font-weight:600}
+.calc-input input,.calc-input select{width:100%;padding:9px;border:2px solid #e0e0e0;border-radius:8px;font-size:0.9rem;background:white}
+.calc-input input:focus,.calc-input select:focus{outline:none;border-color:var(--primary)}
+.calc-btn{width:100%;padding:11px;background:var(--gradient);color:white;border:none;border-radius:8px;font-size:0.95rem;font-weight:600;cursor:pointer;margin-top:8px;transition:all 0.3s}
+.calc-btn.radial{background:var(--wealth-gradient)}
+.calc-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(102,126,234,0.4)}
+.calc-result{margin-top:12px;padding:12px;background:white;border-radius:10px;border-left:4px solid var(--success)}
+.calc-result.radial{border-left-color:#f5576c}
+.calc-result .big-number{font-size:1.5rem;font-weight:bold;color:var(--success)}
+.calc-result.radial .big-number{color:#f5576c}
+.calc-result .detail{font-size:0.82rem;color:#666;margin:3px 0}
+
+.master-plan-timeline{position:relative;padding-left:30px;margin-top:15px}
+.master-plan-timeline::before{content:'';position:absolute;left:10px;top:0;bottom:0;width:3px;background:var(--gradient)}
+.timeline-item{position:relative;margin-bottom:15px;padding:12px;background:#f8f9fa;border-radius:10px;border-left:3px solid var(--primary)}
+.timeline-item::before{content:'';position:absolute;left:-26px;top:18px;width:12px;height:12px;border-radius:50%;background:var(--primary);border:3px solid white;box-shadow:0 0 0 2px var(--primary)}
+.timeline-year{font-weight:bold;color:var(--primary);font-size:0.95rem}
+.timeline-desc{color:#555;font-size:0.85rem;margin-top:4px;line-height:1.5}
+
+.butterfly-section{background:linear-gradient(135deg,#0f0c29 0%,#302b63 50%,#24243e 100%);color:white;padding:35px;border-radius:20px;margin:20px 0;position:relative;overflow:hidden}
+.butterfly-section::before{content:'🦋';position:absolute;font-size:25rem;opacity:0.05;right:-50px;top:-80px;animation:float 8s ease-in-out infinite}
+.butterfly-section h2{color:var(--gold);font-size:1.7rem;margin-bottom:15px;border-bottom:1px solid rgba(255,255,255,0.2);padding-bottom:10px;position:relative;z-index:1}
+.butterfly-quote{font-style:italic;font-size:1rem;line-height:1.8;margin:12px 0;padding:15px;background:rgba(255,255,255,0.08);border-radius:10px;border-left:3px solid var(--gold);position:relative;z-index:1}
+.butterfly-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:15px;position:relative;z-index:1}
+.butterfly-item{background:rgba(255,255,255,0.08);padding:12px;border-radius:10px;backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.1)}
+.butterfly-item h4{color:var(--gold);font-size:0.9rem;margin-bottom:5px}
+.butterfly-item p{font-size:0.8rem;line-height:1.5;opacity:0.9}
+
+.checklist{list-style:none;margin:12px 0}
+.checklist li{padding:8px 12px;background:#f8f9fa;margin-bottom:6px;border-radius:8px;border-left:3px solid var(--success);font-size:0.85rem;display:flex;align-items:center;gap:8px}
+.checklist li::before{content:'✅';font-size:1rem}
+.checklist li.warning{border-left-color:var(--warning)}.checklist li.warning::before{content:'⚠️'}
+.checklist li.critical{border-left-color:var(--danger)}.checklist li.critical::before{content:'🚨'}
+
+.global-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.global-card{background:linear-gradient(135deg,#fff,#f0f4ff);padding:15px;border-radius:12px;border-left:4px solid var(--primary);transition:all 0.3s}
+.global-card:hover{transform:translateY(-3px)}
+.global-card.positive{border-left-color:var(--success)}
+.global-card.negative{border-left-color:var(--danger)}
+.global-card.neutral{border-left-color:var(--warning)}
+.global-card h4{font-size:0.9rem;color:var(--dark);margin-bottom:5px}
+.global-value{font-size:1.2rem;font-weight:bold;margin:4px 0}
+.global-card.positive .global-value{color:var(--success)}
+.global-card.negative .global-value{color:var(--danger)}
+.global-card.neutral .global-value{color:#fd7e14}
+.global-impact{font-size:0.78rem;color:#666;line-height:1.4}
+
+.infra-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.infra-card{background:white;padding:15px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.08);transition:all 0.3s}
+.infra-card:hover{transform:translateY(-3px)}
+.infra-card h4{color:var(--dark);margin-bottom:6px;font-size:0.95rem}
+.infra-status{display:inline-block;padding:2px 8px;border-radius:8px;font-size:0.7rem;font-weight:600;margin-top:6px}
+.infra-status.active{background:#d4edda;color:#155724}
+.infra-status.planned{background:#fff3cd;color:#856404}
+.infra-status.ongoing{background:#cce5ff;color:#004085}
+
+.report-tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.report-tab{padding:7px 14px;background:#f0f0f0;border-radius:18px;cursor:pointer;font-size:0.8rem;transition:all 0.3s}
+.report-tab.active{background:var(--primary);color:white}
+.report-content{display:none}.report-content.active{display:block}
+.report-item{padding:10px;background:#f8f9fa;border-radius:8px;margin-bottom:8px;border-left:3px solid var(--primary)}
+.report-item .date{font-size:0.72rem;color:#888}
+.report-item .title{font-weight:600;color:var(--dark);margin:3px 0;font-size:0.9rem}
+.report-item .desc{font-size:0.82rem;color:#555;line-height:1.5}
+
+.marketplace-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.market-card{background:white;padding:15px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.08);border-top:4px solid var(--primary)}
+.market-card.seller{border-top-color:var(--success)}
+.market-card.buyer{border-top-color:var(--info)}
+.market-card.marketer{border-top-color:var(--warning)}
+.market-card h4{margin-bottom:6px;color:var(--dark);font-size:0.95rem}
+.market-meta{font-size:0.82rem;color:#666;margin:3px 0}
+.contact-btn{display:inline-block;margin-top:8px;padding:5px 12px;background:var(--primary);color:white;border-radius:12px;font-size:0.75rem;cursor:pointer;border:none}
+
+footer{text-align:center;color:white;padding:20px;margin-top:30px;opacity:0.9;font-size:0.82rem}
+
+@media(max-width:768px){
+header h1{font-size:1.5rem}
+.nav-tab{padding:7px 10px;font-size:0.75rem}
+.section-card{padding:15px}
+.butterfly-section{padding:20px}
+.radial-map{height:500px;max-width:500px}
+.radial-center{width:60px;height:60px;font-size:0.65rem}
+.ring-5km{width:140px;height:140px}.ring-15km{width:240px;height:240px}.ring-30km{width:340px;height:340px}.ring-50km{width:440px;height:440px}
+}
+
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-track{background:#f1f1f1;border-radius:4px}
+::-webkit-scrollbar-thumb{background:var(--primary);border-radius:4px}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+<h1>🗺️ Ajmeri Gate Radial Intelligence Platform</h1>
+<p>Center Point: Ajmeri Gate • 8 Directions • 300ft Highways • Expressways • 60-Year Vision (2026-2086)</p>
+<p class="subtitle">✨ "Ek bindu se shuru hokar, pure brahmand tak failna - yeh hai Jaipur ka vikaas" ✨</p>
+<div class="live-indicator">🔴 LIVE • December 09, 2026 • Ajmeri Gate Center (26.9124°N, 75.7873°E) 🇮🇳</div>
+</header>
+
+<div class="stats-bar">
+<div class="stat-card"><div class="number">8</div><div class="label">Directions</div></div>
+<div class="stat-card green"><div class="number">300ft</div><div class="label">Main Highways</div></div>
+<div class="stat-card orange"><div class="number">6</div><div class="label">Expressways</div></div>
+<div class="stat-card gold"><div class="number">60 Yr</div><div class="label">Vision Horizon</div></div>
+<div class="stat-card"><div class="number">₹4,850</div><div class="label">Avg /sqft</div></div>
+<div class="stat-card green"><div class="number">+18.5%</div><div class="label">YoY Growth</div></div>
+<div class="stat-card gold"><div class="number">100x</div><div class="label">60-Yr Multiplier</div></div>
+<div class="stat-card"><div class="number">4</div><div class="label">Master Plans</div></div>
+</div>
+
+<div class="main-nav">
+<div class="nav-tabs">
+<div class="nav-tab radial active" data-tab="radial">🗺️ Ajmeri Gate Center</div>
+<div class="nav-tab highway" data-tab="highways">🛣️ Highway Corridors</div>
+<div class="nav-tab" data-tab="distance">📏 Distance Analysis</div>
+<div class="nav-tab" data-tab="masterplans">📋 4 Master Plans</div>
+<div class="nav-tab" data-tab="airport">✈️ Airport Expansion</div>
+<div class="nav-tab" data-tab="sectors">🏭 All Sectors</div>
+<div class="nav-tab" data-tab="fruits">🍎 F&V Zones</div>
+<div class="nav-tab" data-tab="300ft">🛤️ 300ft Roads</div>
+<div class="nav-tab" data-tab="properties">🏘️ Properties</div>
+<div class="nav-tab" data-tab="calculators">🧮 Calculators</div>
+<div class="nav-tab" data-tab="reports">📊 60-Yr Reports</div>
+<div class="nav-tab" data-tab="global">🌍 Global</div>
+<div class="nav-tab elite" data-tab="elite">👑 Elite</div>
+<div class="nav-tab tech" data-tab="tech">🚀 Future Tech</div>
+<div class="nav-tab freedom" data-tab="freedom">🕊️ Freedom</div>
+<div class="nav-tab legacy" data-tab="legacy">💎 Legacy</div>
+<div class="nav-tab" data-tab="butterfly">🦋 Butterfly</div>
+</div>
+</div>
+
+<!-- ============ AJMERI GATE RADIAL CENTER TAB ============ -->
+<div id="tab-radial" class="tab-content active">
+<div class="section-card radial">
+<h2>🗺️ Ajmeri Gate - The Heart of Jaipur (Radial Analysis)</h2>
+<p style="color:#666;margin-bottom:15px">Ajmeri Gate ko center point maan ke, 8 directions me Jaipur ka complete radial analysis. Har direction me distance-wise growth, ROI, aur opportunities.</p>
+
+<div class="radial-map">
+<div class="radial-ring ring-5km"></div>
+<div class="radial-ring ring-15km"></div>
+<div class="radial-ring ring-30km"></div>
+<div class="radial-ring ring-50km"></div>
+<div class="ring-label" style="top:50%;left:calc(50% + 105px);transform:translateY(-50%)">5km</div>
+<div class="ring-label" style="top:50%;left:calc(50% + 180px);transform:translateY(-50%)">15km</div>
+<div class="ring-label" style="top:50%;left:calc(50% + 255px);transform:translateY(-50%)">30km</div>
+<div class="ring-label" style="top:50%;left:calc(50% + 330px);transform:translateY(-50%)">50km</div>
+
+<div class="radial-direction dir-n">🧭 NORTH</div>
+<div class="radial-direction dir-ne">🧭 NE</div>
+<div class="radial-direction dir-e">🧭 EAST</div>
+<div class="radial-direction dir-se">🧭 SE</div>
+<div class="radial-direction dir-s">🧭 SOUTH</div>
+<div class="radial-direction dir-sw">🧭 SW</div>
+<div class="radial-direction dir-w">🧭 WEST</div>
+<div class="radial-direction dir-nw">🧭 NW</div>
+
+<div class="radial-center">🕌<br>AJMERI<br>GATE</div>
+
+<!-- North Direction Points -->
+<div class="radial-point premium" style="top:38%;left:48%">Sindhi Camp (2km)</div>
+<div class="radial-point" style="top:28%;left:45%">Station Area (4km)</div>
+<div class="radial-point hot" style="top:18%;left:42%">Amer Road (12km)</div>
+<div class="radial-point future" style="top:8%;left:40%">Kotputli (45km)</div>
+
+<!-- NE Direction Points -->
+<div class="radial-point" style="top:35%;left:62%">Ramgarh Road (5km)</div>
+<div class="radial-point hot" style="top:22%;left:68%">Delhi Road (18km)</div>
+<div class="radial-point future" style="top:10%;left:75%">Delhi (280km)</div>
+
+<!-- East Direction Points -->
+<div class="radial-point premium" style="top:48%;left:68%">Tonk Road Start (3km)</div>
+<div class="radial-point hot" style="top:50%;left:78%">Sitapura SEZ (18km)</div>
+<div class="radial-point future" style="top:52%;left:88%">Agra (240km)</div>
+
+<!-- SE Direction Points -->
+<div class="radial-point premium" style="top:62%;left:65%">Jagatpura (8km)</div>
+<div class="radial-point hot" style="top:72%;left:72%">Lalsot Road (35km)</div>
+<div class="radial-point future" style="top:82%;left:80%">Aurangabad (350km)</div>
+
+<!-- South Direction Points -->
+<div class="radial-point" style="top:62%;left:48%">New Sanganer Road (4km)</div>
+<div class="radial-point hot" style="top:72%;left:50%">Airport (13km)</div>
+<div class="radial-point future" style="top:82%;left:52%">Mumbai (1150km)</div>
+
+<!-- SW Direction Points -->
+<div class="radial-point premium" style="top:62%;left:32%">Vaishali Nagar (8km)</div>
+<div class="radial-point hot" style="top:72%;left:25%">Ajmer Road (15km)</div>
+<div class="radial-point future" style="top:82%;left:18%">Ajmer (135km)</div>
+
+<!-- West Direction Points -->
+<div class="radial-point premium" style="top:50%;left:28%">Shastri Nagar (5km)</div>
+<div class="radial-point" style="top:50%;left:18%">Mansarovar (9km)</div>
+<div class="radial-point future" style="top:50%;left:8%">Ahmedabad (520km)</div>
+
+<!-- NW Direction Points -->
+<div class="radial-point" style="top:35%;left:30%">Jhotwara (7km)</div>
+<div class="radial-point hot" style="top:22%;left:22%">Ring Road West (12km)</div>
+<div class="radial-point future" style="top:10%;left:15%">Sikar (110km)</div>
+</div>
+
+<h3 style="margin-top:25px">📊 8 Directions - Quick Overview</h3>
+<div class="insight-grid">
+<div class="insight-card hot"><h4>🧭 NORTH - Amer Road Corridor</h4><div class="metric">0-45km • +22% CAGR</div><p>Amer Fort tourism, heritage corridor. 300ft highway expansion. Premium villas, hotels, resorts. 45km tak Kotputli industrial node.</p></div>
+<div class="insight-card hot"><h4>🧭 NE - Delhi Road Corridor</h4><div class="metric">0-280km • +25% CAGR</div><p>Delhi-Mumbai Expressway junction. Highest growth potential. Manufacturing, logistics, warehousing. Early bird paradise.</p></div>
+<div class="insight-card premium"><h4>🧭 EAST - Tonk Road/Sitapura</h4><div class="metric">0-240km • +20% CAGR</div><p>Airport proximity, SEZ industrial hub. New airport expansion 13km. IT parks, manufacturing, F&V zone nearby.</p></div>
+<div class="insight-card hot"><h4>🧭 SE - Jagatpura Corridor</h4><div class="metric">0-350km • +22% CAGR</div><p>IT hub, educational zone. Premium residential. 300ft Jagatpura road. Highest demand corridor currently.</p></div>
+<div class="insight-card premium"><h4>🧭 SOUTH - Airport Corridor</h4><div class="metric">0-1150km • +18% CAGR</div><p>New airport expansion (2027). Mumbai expressway connection. Hospitality, commercial, logistics hub.</p></div>
+<div class="insight-card hot"><h4>🧭 SW - Ajmer Road Corridor</h4><div class="metric">0-135km • +20% CAGR</div><p>Ajmer pushkar tourism. 300ft highway. Residential plots, commercial. Vaishali Nagar established.</p></div>
+<div class="insight-card"><h4>🧭 WEST - Mansarovar/Shastri Nagar</h4><div class="metric">0-520km • +15% CAGR</div><p>Established residential. Ring Road connectivity. Stable growth. Ahmedabad direction industrial.</p></div>
+<div class="insight-card future"><h4>🧭 NW - Jhotwara/Sikar Road</h4><div class="metric">0-110km • +18% CAGR</div><p>Emerging corridor. Ring Road impact. Future growth zone. Affordable entry point.</p></div>
+</div>
+</div>
+
+<div class="section-card radial">
+<h2>🎯 Ajmeri Gate Center - Distance-wise Growth Analysis</h2>
+<table class="distance-table">
+<thead><tr><th>Distance from Center</th><th>Zone Type</th><th>Avg Rate/sqft</th><th>5-Yr ROI</th><th>10-Yr ROI</th><th>30-Yr ROI</th><th>60-Yr Vision</th></tr></thead>
+<tbody>
+<tr><td>0-5 km</td><td>Prime City</td><td>₹12,000-25,000</td><td>+40%</td><td>+100%</td><td>+800%</td><td class="premium">Heritage Premium</td></tr>
+<tr><td>5-10 km</td><td>Inner Ring</td><td>₹6,000-12,000</td><td>+55%</td><td>+150%</td><td>+1200%</td><td class="hot">Mature Growth</td></tr>
+<tr><td>10-20 km</td><td>Middle Ring</td><td>₹3,500-6,000</td><td>+75%</td><td>+220%</td><td>+1800%</td><td class="hot">Sweet Spot</td></tr>
+<tr><td>20-35 km</td><td>Outer Ring</td><td>₹2,000-3,500</td><td>+100%</td><td>+320%</td><td>+2500%</td><td class="future">High Growth</td></tr>
+<tr><td>35-50 km</td><td>Peri-Urban</td><td>₹1,200-2,000</td><td>+150%</td><td>+450%</td><td>+3500%</td><td class="future">Emerging Zone</td></tr>
+<tr><td>50-100 km</td><td>Satellite</td><td>₹600-1,200</td><td>+200%</td><td>+600%</td><td>+5000%</td><td class="future">Future Corridor</td></tr>
+<tr><td>100-300 km</td><td>Regional</td><td>₹300-600</td><td>+250%</td><td>+800%</td><td>+7000%</td><td class="future">Long-term Bet</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<!-- ============ HIGHWAY CORRIDORS TAB ============ -->
+<div id="tab-highways" class="tab-content">
+<div class="section-card highway">
+<h2>🛣️ Highway Corridors - Ajmeri Gate Se Expressway Tak</h2>
+<p style="color:#666;margin-bottom:15px">Har highway ka complete analysis - distance to distance, node to node, ROI to ROI. Present 300ft roads se lekar future expressways tak.</p>
+
+<!-- NH48 - Delhi Highway -->
+<div class="highway-corridor">
+<div class="highway-header">
+<div class="highway-title">🛣️ NH-48 (Delhi Highway) - NE Direction</div>
+<div class="highway-badge">300ft • Expressway Connected</div>
+</div>
+<div class="highway-stats">
+<div class="highway-stat"><div class="val">280 km</div><div class="lbl">Total Length to Delhi</div></div>
+<div class="highway-stat"><div class="val">300 ft</div><div class="lbl">Current Width</div></div>
+<div class="highway-stat"><div class="val">+25%</div><div class="lbl">Avg CAGR</div></div>
+<div class="highway-stat"><div class="val">1.5 Lakh</div><div class="lbl">Daily Traffic</div></div>
+<div class="highway-stat"><div class="val">2028</div><div class="lbl">Expressway Ready</div></div>
+</div>
+<div class="highway-timeline">
+<div class="highway-node premium"><div class="dist">📍 0 km - Ajmeri Gate</div><div class="name">Center Point</div><div class="price">₹15,000/sqft</div><div class="roi">Heritage Zone</div></div>
+<div class="highway-node"><div class="dist">📍 4 km</div><div class="name">Station Area</div><div class="price">₹8,500/sqft</div><div class="roi">+18% CAGR</div></div>
+<div class="highway-node hot"><div class="dist">📍 12 km</div><div class="name">200 Ft Bypass</div><div class="price">₹5,200/sqft</div><div class="roi">+22% CAGR 🔥</div></div>
+<div class="highway-node hot"><div class="dist">📍 18 km</div><div class="name">Delhi Road Corridor</div><div class="price">₹4,100/sqft</div><div class="roi">+25% CAGR 🔥</div></div>
+<div class="highway-node future"><div class="dist">📍 30 km</div><div class="name">Kotputli Node</div><div class="price">₹2,200/sqft</div><div class="roi">+30% CAGR 🚀</div></div>
+<div class="highway-node future"><div class="dist">📍 45 km</div><div class="name">Shahpura</div><div class="price">₹1,500/sqft</div><div class="roi">+35% CAGR 🚀</div></div>
+<div class="highway-node future"><div class="dist">📍 100 km</div><div class="name">Behror (Border)</div><div class="price">₹800/sqft</div><div class="roi">+40% CAGR 🚀</div></div>
+<div class="highway-node future"><div class="dist">📍 280 km</div><div class="name">Delhi</div><div class="price">₹25,000/sqft</div><div class="roi">Metro City</div></div>
+</div>
+</div>
+
+<!-- Ajmer Road -->
+<div class="highway-corridor">
+<div class="highway-header">
+<div class="highway-title">🛣️ NH-48 (Ajmer Highway) - SW Direction</div>
+<div class="highway-badge">300ft • Mumbai Connected</div>
+</div>
+<div class="highway-stats">
+<div class="highway-stat"><div class="val">420 km</div><div class="lbl">To Ahmedabad</div></div>
+<div class="highway-stat"><div class="val">300 ft</div><div class="lbl">Current Width</div></div>
+<div class="highway-stat"><div class="val">+20%</div><div class="lbl">Avg CAGR</div></div>
+<div class="highway-stat"><div class="val">1.2 Lakh</div><div class="lbl">Daily Traffic</div></div>
+<div class="highway-stat"><div class="val">2029</div><div class="lbl">Mumbai Express</div></div>
+</div>
+<div class="highway-timeline">
+<div class="highway-node premium"><div class="dist">📍 0 km</div><div class="name">Ajmeri Gate</div><div class="price">₹15,000/sqft</div><div class="roi">Center</div></div>
+<div class="highway-node"><div class="dist">📍 5 km</div><div class="name">Shastri Nagar</div><div class="price">₹7,500/sqft</div><div class="roi">+16% CAGR</div></div>
+<div class="highway-node"><div class="dist">📍 9 km</div><div class="name">Mansarovar</div><div class="price">₹6,200/sqft</div><div class="roi">+17% CAGR</div></div>
+<div class="highway-node hot"><div class="dist">📍 15 km</div><div class="name">Ajmer Road Corridor</div><div class="price">₹4,500/sqft</div><div class="roi">+22% CAGR 🔥</div></div>
+<div class="highway-node future"><div class="dist">📍 25 km</div><div class="name">Kishangarh</div><div class="price">₹2,800/sqft</div><div class="roi">+25% CAGR 🚀</div></div>
+<div class="highway-node"><div class="dist">📍 135 km</div><div class="name">Ajmer-Pushkar</div><div class="price">₹3,500/sqft</div><div class="roi">Tourism Hub</div></div>
+<div class="highway-node future"><div class="dist">📍 420 km</div><div class="name">Ahmedabad</div><div class="price">₹8,500/sqft</div><div class="roi">Metro Connect</div></div>
+</div>
+</div>
+
+<!-- Tonk Road -->
+<div class="highway-corridor">
+<div class="highway-header">
+<div class="highway-title">🛣️ NH-12 (Tonk Road) - East Direction</div>
+<div class="highway-badge">300ft • SEZ Connected</div>
+</div>
+<div class="highway-stats">
+<div class="highway-stat"><div class="val">380 km</div><div class="lbl">To Kota</div></div>
+<div class="highway-stat"><div class="val">300 ft</div><div class="lbl">Current Width</div></div>
+<div class="highway-stat"><div class="val">+20%</div><div class="lbl">Avg CAGR</div></div>
+<div class="highway-stat"><div class="val">85K</div><div class="lbl">Daily Traffic</div></div>
+<div class="highway-stat"><div class="val">2027</div><div class="lbl">Airport Expansion</div></div>
+</div>
+<div class="highway-timeline">
+<div class="highway-node premium"><div class="dist">📍 0 km</div><div class="name">Ajmeri Gate</div><div class="price">₹15,000/sqft</div><div class="roi">Center</div></div>
+<div class="highway-node premium"><div class="dist">📍 3 km</div><div class="name">Tonk Road Start</div><div class="price">₹8,000/sqft</div><div class="roi">+18% CAGR</div></div>
+<div class="highway-node hot"><div class="dist">📍 13 km</div><div class="name">New Airport</div><div class="price">₹5,500/sqft</div><div class="roi">+25% CAGR 🔥</div></div>
+<div class="highway-node hot"><div class="dist">📍 18 km</div><div class="name">Sitapura SEZ</div><div class="price">₹4,200/sqft</div><div class="roi">+22% CAGR 🔥</div></div>
+<div class="highway-node future"><div class="dist">📍 35 km</div><div class="name">Tonk</div><div class="price">₹2,500/sqft</div><div class="roi">+28% CAGR 🚀</div></div>
+<div class="highway-node future"><div class="dist">📍 120 km</div><div class="name">Bundi</div><div class="price">₹1,500/sqft</div><div class="roi">+30% CAGR 🚀</div></div>
+<div class="highway-node"><div class="dist">📍 380 km</div><div class="name">Kota</div><div class="price">₹4,000/sqft</div><div class="roi">Edu Hub</div></div>
+</div>
+</div>
+
+<!-- Jagatpura Road -->
+<div class="highway-corridor">
+<div class="highway-header">
+<div class="highway-title">🛣️ Jagatpura Road - SE Direction</div>
+<div class="highway-badge">300ft • IT Hub • Hottest</div>
+</div>
+<div class="highway-stats">
+<div class="highway-stat"><div class="val">350 km</div><div class="lbl">To Indore</div></div>
+<div class="highway-stat"><div class="val">300 ft</div><div class="lbl">Current Width</div></div>
+<div class="highway-stat"><div class="val">+22%</div><div class="lbl">Avg CAGR 🔥</div></div>
+<div class="highway-stat"><div class="val">95K</div><div class="lbl">Daily Traffic</div></div>
+<div class="highway-stat"><div class="val">HOTTEST</div><div class="lbl">Current Status</div></div>
+</div>
+<div class="highway-timeline">
+<div class="highway-node premium"><div class="dist">📍 0 km</div><div class="name">Ajmeri Gate</div><div class="price">₹15,000/sqft</div><div class="roi">Center</div></div>
+<div class="highway-node premium"><div class="dist">📍 4 km</div><div class="name">Durgapura</div><div class="price">₹9,500/sqft</div><div class="roi">+17% CAGR</div></div>
+<div class="highway-node hot"><div class="dist">📍 8 km</div><div class="name">Jagatpura</div><div class="price">₹6,800/sqft</div><div class="roi">+24% CAGR 🔥</div></div>
+<div class="highway-node hot"><div class="dist">📍 15 km</div><div class="name">Mahapura Road</div><div class="price">₹4,500/sqft</div><div class="roi">+26% CAGR 🔥</div></div>
+<div class="highway-node future"><div class="dist">📍 25 km</div><div class="name">Lalsot Road</div><div class="price">₹2,800/sqft</div><div class="roi">+28% CAGR 🚀</div></div>
+<div class="highway-node future"><div class="dist">📍 80 km</div><div class="name">Dausa</div><div class="price">₹2,000/sqft</div><div class="roi">+30% CAGR 🚀</div></div>
+<div class="highway-node future"><div class="dist">📍 350 km</div><div class="name">Indore</div><div class="price">₹5,500/sqft</div><div class="roi">Metro Connect</div></div>
+</div>
+</div>
+
+<!-- Amer Road -->
+<div class="highway-corridor">
+<div class="highway-header">
+<div class="highway-title">🛣️ Amer Road - North Direction</div>
+<div class="highway-badge">300ft • Heritage Tourism</div>
+</div>
+<div class="highway-stats">
+<div class="highway-stat"><div class="val">110 km</div><div class="lbl">To Sikar</div></div>
+<div class="highway-stat"><div class="val">300 ft</div><div class="lbl">Current Width</div></div>
+<div class="highway-stat"><div class="val">+22%</div><div class="lbl">Avg CAGR</div></div>
+<div class="highway-stat"><div class="val">75K</div><div class="lbl">Daily Traffic</div></div>
+<div class="highway-stat"><div class="val">TOURISM</div><div class="lbl">Special Zone</div></div>
+</div>
+<div class="highway-timeline">
+<div class="highway-node premium"><div class="dist">📍 0 km</div><div class="name">Ajmeri Gate</div><div class="price">₹15,000/sqft</div><div class="roi">Center</div></div>
+<div class="highway-node"><div class="dist">📍 5 km</div><div class="name">Ramganj Bazaar</div><div class="price">₹10,000/sqft</div><div class="roi">+15% CAGR</div></div>
+<div class="highway-node hot"><div class="dist">📍 12 km</div><div class="name">Amer Fort</div><div class="price">₹7,500/sqft</div><div class="roi">+22% CAGR 🔥</div></div>
+<div class="highway-node future"><div class="dist">📍 25 km</div><div class="name">Virat Nagar</div><div class="price">₹2,500/sqft</div><div class="roi">+28% CAGR 🚀</div></div>
+<div class="highway-node future"><div class="dist">📍 45 km</div><div class="name">Kotputli</div><div class="price">₹2,000/sqft</div><div class="roi">+30% CAGR 🚀</div></div>
+<div class="highway-node"><div class="dist">📍 110 km</div><div class="name">Sikar</div><div class="price">₹3,200/sqft</div><div class="roi">Regional Hub</div></div>
+</div>
+</div>
+
+<!-- Ring Road -->
+<div class="highway-corridor">
+<div class="highway-header">
+<div class="highway-title">🔄 Jaipur Ring Road - Circular</div>
+<div class="highway-badge">300ft • Complete Loop</div>
+</div>
+<div class="highway-stats">
+<div class="highway-stat"><div class="val">70 km</div><div class="lbl">Total Length</div></div>
+<div class="highway-stat"><div class="val">300 ft</div><div class="lbl">Width</div></div>
+<div class="highway-stat"><div class="val">+20%</div><div class="lbl">Avg CAGR</div></div>
+<div class="highway-stat"><div class="val">2 Lakh</div><div class="lbl">Daily Traffic</div></div>
+<div class="highway-stat"><div class="val">2027</div><div class="lbl">Full Complete</div></div>
+</div>
+<div class="highway-timeline">
+<div class="highway-node premium"><div class="dist">📍 Ajmeri Gate</div><div class="name">Center</div><div class="price">₹15,000/sqft</div><div class="roi">Hub</div></div>
+<div class="highway-node hot"><div class="dist">📍 12 km</div><div class="name">North Ring</div><div class="price">₹5,500/sqft</div><div class="roi">+22% 🔥</div></div>
+<div class="highway-node hot"><div class="dist">📍 18 km</div><div class="name">East Ring</div><div class="price">₹5,200/sqft</div><div class="roi">+24% 🔥</div></div>
+<div class="highway-node hot"><div class="dist">📍 25 km</div><div class="name">South Ring</div><div class="price">₹4,800/sqft</div><div class="roi">+23% 🔥</div></div>
+<div class="highway-node hot"><div class="dist">📍 30 km</div><div class="name">West Ring</div><div class="price">₹5,000/sqft</div><div class="roi">+22% 🔥</div></div>
+<div class="highway-node"><div class="dist">📍 70 km</div><div class="name">Full Loop</div><div class="price">Varies</div><div class="roi">Complete Circle</div></div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ============ DISTANCE ANALYSIS TAB ============ -->
+<div id="tab-distance" class="tab-content">
+<div class="section-card">
+<h2>📏 Distance Analysis - Ajmeri Gate Se Sab Kone Tak</h2>
+
+<h3>🎯 Critical Distances & ROI Mapping</h3>
+<table class="distance-table">
+<thead><tr><th>Destination</th><th>Distance</th><th>Direction</th><th>Current Rate</th><th>5-Yr Target</th><th>10-Yr Target</th><th>30-Yr Target</th><th>60-Yr Vision</th></tr></thead>
+<tbody>
+<tr><td>Sindhi Camp</td><td>2 km</td><td>🧭 North</td><td>₹10,000</td><td>₹18,000</td><td>₹32,000</td><td>₹2.5L</td><td class="premium">Prime</td></tr>
+<tr><td>Mansarovar</td><td>9 km</td><td>🧭 West</td><td>₹6,200</td><td>₹12,000</td><td>₹24,000</td><td>₹1.8L</td><td class="hot">Mature</td></tr>
+<tr><td>Jagatpura</td><td>8 km</td><td>🧭 SE</td><td>₹6,800</td><td>₹14,000</td><td>₹29,000</td><td>₹2.2L</td><td class="hot">Hottest</td></tr>
+<tr><td>Vaishali Nagar</td><td>8 km</td><td>🧭 SW</td><td>₹6,500</td><td>₹13,000</td><td>₹27,000</td><td>₹2L</td><td class="hot">Premium</td></tr>
+<tr><td>New Airport</td><td>13 km</td><td>🧭 South</td><td>₹5,500</td><td>₹12,500</td><td>₹28,000</td><td>₹2.3L</td><td class="hot">Airport Boom</td></tr>
+<tr><td>Sitapura SEZ</td><td>18 km</td><td>🧭 East</td><td>₹4,200</td><td>₹9,500</td><td>₹22,000</td><td>₹1.9L</td><td class="future">Industrial</td></tr>
+<tr><td>Delhi Road Corridor</td><td>18 km</td><td>🧭 NE</td><td>₹4,100</td><td>₹10,000</td><td>₹25,000</td><td>₹2.1L</td><td class="future">Expressway</td></tr>
+<tr><td>Amer Fort Area</td><td>12 km</td><td>🧭 North</td><td>₹7,500</td><td>₹15,000</td><td>₹32,000</td><td>₹2.5L</td><td class="premium">Tourism</td></tr>
+<tr><td>Kotputli</td><td>45 km</td><td>🧭 NE</td><td>₹2,200</td><td>₹6,000</td><td>₹16,000</td><td>₹1.2L</td><td class="future">Industrial Node</td></tr>
+<tr><td>Shahpura</td><td>45 km</td><td>🧭 SW</td><td>₹1,500</td><td>₹4,500</td><td>₹12,000</td><td>₹90K</td><td class="future">Satellite</td></tr>
+<tr><td>Ajmer</td><td>135 km</td><td>🧭 SW</td><td>₹3,500</td><td>₹8,500</td><td>₹20,000</td><td>₹1.5L</td><td class="future">Pilgrimage Hub</td></tr>
+<tr><td>Kota</td><td>380 km</td><td>🧭 SE</td><td>₹4,000</td><td>₹9,000</td><td>₹20,000</td><td>₹1.4L</td><td class="future">Edu Hub</td></tr>
+<tr><td>Delhi</td><td>280 km</td><td>🧭 NE</td><td>₹25,000</td><td>₹45,000</td><td>₹85,000</td><td>₹5L</td><td class="premium">Metro</td></tr>
+<tr><td>Mumbai</td><td>1150 km</td><td>🧭 South</td><td>₹35,000</td><td>₹60,000</td><td>₹1.2L</td><td>₹7L</td><td class="premium">Financial Capital</td></tr>
+</tbody>
+</table>
+
+<h3 style="margin-top:25px">📊 Distance-Based Investment Strategy</h3>
+<div class="insight-grid">
+<div class="insight-card premium"><h4>🎯 0-10 km - Premium Zone</h4><div class="metric">₹6K-15K/sqft</div><p>Low risk, stable returns. End-use ke liye best. Rental yield 3-4%. Capital appreciation 15-18% CAGR. Established infrastructure.</p></div>
+<div class="insight-card hot"><h4>🎯 10-25 km - Sweet Spot</h4><div class="metric">₹3K-6K/sqft</div><p>Best risk-reward ratio. Investment ke liye ideal. Rental yield 2.5-3.5%. Appreciation 20-25% CAGR. Infrastructure developing.</p></div>
+<div class="insight-card future"><h4>🎯 25-50 km - High Growth</h4><div class="metric">₹1.5K-3K/sqft</div><p>High appreciation potential. Long-term hold. Appreciation 25-35% CAGR. Future infrastructure coming. Early bird advantage.</p></div>
+<div class="insight-card future"><h4>🎯 50-100 km - Emerging</h4><div class="metric">₹800-1.5K/sqft</div><p>Highest growth potential. Very long-term. Appreciation 30-40% CAGR. Satellite townships ban rahe hain. Generational wealth.</p></div>
+<div class="insight-card"><h4>🎯 100-300 km - Regional</h4><div class="metric">₹300-800/sqft</div><p>Speculative but high upside. Expressway connectivity key. Appreciation 25-40% CAGR. Diversification ke liye.</p></div>
+<div class="insight-card"><h4>🎯 300+ km - National</h4><div class="metric">₹200-500/sqft</div><p>Portfolio diversification. Tier-2 cities boom. Appreciation 20-30% CAGR. Long-term horizon 20+ years.</p></div>
+</div>
+</div>
+</div>
+
+<!-- ============ 4 MASTER PLANS TAB ============ -->
+<div id="tab-masterplans" class="tab-content">
+<div class="section-card">
+<h2>📋 4 Master Plans - Complete Development Vision</h2>
+
+<h3>🏛️ 1. JDA Master Plan 2025-2045</h3>
+<div class="insight-grid">
+<div class="insight-card"><h4>📊 Population Target</h4><div class="metric">65 Lakh by 2045</div><p>Current 42 Lakh se 65 Lakh tak. 23 Lakh new population accommodate karna. 15,000 hectare new development area.</p></div>
+<div class="insight-card"><h4>🏘️ Housing Target</h4><div class="metric">12 Lakh New Units</div><p>Affordable: 5L | Mid: 4L | Premium: 2L | Luxury: 1L. 800 hectare residential development.</p></div>
+<div class="insight-card"><h4>🛣️ Road Network</h4><div class="metric">3,500 km Roads</div><p>300ft main roads: 45 | 200ft: 120 | 150ft: 280 | 100ft: 800. Total road area: 18% of city.</p></div>
+<div class="insight-card"><h4>🌳 Green Coverage</h4><div class="metric">25% Green Area</div><p>Parks, gardens, green belts. 2,500 hectare green space. 500 new parks. Urban forest development.</p></div>
+</div>
+
+<h3 style="margin-top:25px">🇮🇳 2. Central Master Development Plan (Govt of India)</h3>
+<div class="insight-grid">
+<div class="insight-card future"><h4>🏙️ Smart City 2.0</h4><div class="metric">₹2,200 Cr Budget</div><p>IoT, AI, 5G enabled infrastructure. Command control center. Smart utilities. Digital governance. 100% Wi-Fi zones.</p></div>
+<div class="insight-card future"><h4>🚇 Metro Expansion</h4><div class="metric">5 Corridors by 2035</div><p>Phase 1: Mansarovar-Vaishali (Active) | Phase 2: Bani Park (2027) | Phase 3: Airport (2029) | Phase 4: Sitapura (2032) | Phase 5: Amer (2035)</p></div>
+<div class="insight-card future"><h4>🏭 Industrial Corridors</h4><div class="metric">DMIC + IMEC</div><p>Delhi-Mumbai Industrial Corridor: Kotputli node. India-Middle East-Europe Corridor: Logistics hub. ₹90,000 Cr investment.</p></div>
+<div class="insight-card future"><h4>🏠 PMAY-Urban 2.0</h4><div class="metric">2 Lakh Houses</div><p>Affordable housing mission. EWS/LIG focus. ₹2.67 Lakh subsidy. Interest subsidy scheme. Slum rehabilitation.</p></div>
+</div>
+
+<h3 style="margin-top:25px">🌍 3. International Investment Master Plan</h3>
+<div class="insight-grid">
+<div class="insight-card elite"><h4>🇸🇬 Singapore Partnership</h4><div class="metric">$2.8B FDI</div><p>IT parks, SEZ development. Smart city expertise. Jurong Town model. Jagatpura IT corridor development.</p></div>
+<div class="insight-card elite"><h4>🇯🇵 Japan Corridor</h4><div class="metric">$1.2B Investment</div><p>Delhi-Mumbai industrial corridor. Manufacturing excellence. Bullet train connectivity. Quality infrastructure.</p></div>
+<div class="insight-card elite"><h4>🇦🇪 UAE CEPA</h4><div class="metric">$1.5B FDI</div><p>Commercial, retail development. Gems & jewellery hub. Tourism partnership. NRI investment channel.</p></div>
+<div class="insight-card elite"><h4>🇺🇸 USA Tech Partnership</h4><div class="metric">$950M Investment</div><p>IT services, startups. iCET partnership. Silicon Valley connection. Jagatpura tech park expansion.</p></div>
+<div class="insight-card elite"><h4>🇩🇪 Germany Green Tech</h4><div class="metric">$420M Investment</div><p>Renewable energy, auto components. Green manufacturing. Sustainable development. Sitapura green zone.</p></div>
+<div class="insight-card elite"><h4>🇬🇧 UK Healthcare</h4><div class="metric">$680M Investment</div><p>Multi-specialty hospitals. Medical tourism. Education partnerships. Premium healthcare infrastructure.</p></div>
+</div>
+
+<h3 style="margin-top:25px">👑 4. Ultra High Extreme Authority Development Plan</h3>
+<div class="insight-grid">
+<div class="insight-card hot"><h4>🚀 National Investment & Manufacturing Zones (NIMZ)</h4><div class="metric">10,000 Acre</div><p>Ultra-large industrial zones. World-class infrastructure. Single window clearance. Global manufacturing hub. Kotputli-Jaipur NIMZ proposed.</p></div>
+<div class="insight-card hot"><h4>🏛️ Defense Industrial Corridor</h4><div class="metric">₹20,000 Cr</div><p>Rajasthan part of UP-Rajasthan defense corridor. Jaipur node: Aerospace, defense manufacturing. High-tech employment.</p></div>
+<div class="insight-card hot"><h4>🌐 Global City Initiative</h4><div class="metric">World-Class Infrastructure</div><p>International airport hub. Convention center. Financial district. Diplomatic enclave. Global business destination.</p></div>
+<div class="insight-card hot"><h4>⚡ Renewable Energy Mega Zone</h4><div class="metric">5 GW by 2030</div><p>Solar, wind, green hydrogen. Energy independence. Green manufacturing. Carbon neutral city goal.</p></div>
+<div class="insight-card hot"><h4>🎓 Education & Research Hub</h4><div class="metric">5 Int'l Universities</div><p>World-class institutions. Research parks. Innovation ecosystem. Student city. 1 Lakh students target.</p></div>
+<div class="insight-card hot"><h4>🏥 Medical Tourism Hub</h4><div class="metric">$2B by 2030</div><p>Super-specialty hospitals. International patients. Wellness tourism. Healthcare city development.</p></div>
+</div>
+</div>
+</div>
+
+<!-- ============ AIRPORT EXPANSION TAB ============ -->
+<div id="tab-airport" class="tab-content">
+<div class="section-card">
+<h2>✈️ Jaipur Airport Expansion - Complete Analysis</h2>
+
+<div class="insight-grid">
+<div class="insight-card premium"><h4>📍 Current Status</h4><div class="metric">13 km from Center</div><p>Ajmeri Gate se 13 km south. Sanganer me located. 1.5 Lakh passengers/day. 15 international flights. 25 domestic routes.</p></div>
+<div class="insight-card hot"><h4>🏗️ Expansion Plan (2027)</h4><div class="metric">₹1,800 Cr Budget</div><p>New integrated terminal. 50 Lakh passenger capacity. 8 new aerobridges. Cargo hub expansion. International flights double.</p></div>
+<div class="insight-card future"><h4>🛬 Phase 2 (2030)</h4><div class="metric">1 Cr Capacity</div><p>Second terminal. MRO facility. Aviation SEZ. Cargo city. Maintenance hub. 100+ flights daily.</p></div>
+<div class="insight-card future"><h4>🚀 Phase 3 (2035)</h4><div class="metric">2 Cr Capacity</div><p>Third runway. Hyperloop connection. Drone port. Space tourism link. Global aviation hub status.</p></div>
+</div>
+
+<h3 style="margin-top:25px">📊 Airport Impact on Property Prices</h3>
+<table class="distance-table">
+<thead><tr><th>Distance from Airport</th><th>Zone</th><th>2026 Rate</th><th>2027 (Post-Expansion)</th><th>2030</th><th>2035</th><th>2050</th></tr></thead>
+<tbody>
+<tr><td>0-5 km</td><td>Airport Zone</td><td>₹5,500</td><td>₹8,500</td><td>₹15,000</td><td>₹35,000</td><td class="premium">₹1.5L</td></tr>
+<tr><td>5-10 km</td><td>Inner Airport</td><td>₹4,800</td><td>₹7,200</td><td>₹12,500</td><td>₹28,000</td><td class="hot">₹1.2L</td></tr>
+<tr><td>10-15 km</td><td>Middle Airport</td><td>₹4,200</td><td>₹6,200</td><td>₹10,500</td><td>₹22,000</td><td class="hot">₹95K</td></tr>
+<tr><td>15-25 km</td><td>Outer Airport</td><td>₹3,500</td><td>₹5,000</td><td>₹8,500</td><td>₹18,000</td><td class="future">₹75K</td></tr>
+<tr><td>25-40 km</td><td>Airport Periphery</td><td>₹2,500</td><td>₹3,800</td><td>₹6,500</td><td>₹14,000</td><td class="future">₹55K</td></tr>
+</tbody>
+</table>
+
+<h3 style="margin-top:25px">🎯 Airport-Linked Opportunities</h3>
+<div class="insight-grid">
+<div class="insight-card hot"><h4>🏨 Hotels & Hospitality</h4><div class="metric">50 New Hotels by 2030</div><p>Business hotels, luxury resorts, budget stays. Airport proximity premium. 5-star, 4-star, 3-star categories. MNC chains entering.</p></div>
+<div class="insight-card hot"><h4>🏬 Commercial Offices</h4><div class="metric">Grade-A Demand +40%</div><p>MNC offices, co-working spaces, business centers. Airport connectivity critical. IT companies, consulting firms.</p></div>
+<div class="insight-card future"><h4>📦 Logistics & Warehousing</h4><div class="metric">₹5,000 Cr Market</div><p>Air cargo hub. E-commerce fulfillment. Cold storage. Express delivery centers. 24/7 operations.</p></div>
+<div class="insight-card future"><h4>🏭 Aviation SEZ</h4><div class="metric">MRO + Training</div><p>Aircraft maintenance. Pilot training. Aviation academy. Component manufacturing. High-skill jobs.</p></div>
+<div class="insight-card premium"><h4>🏡 Residential Premium</h4><div class="metric">NRI Buyer Magnet</div><p>Frequent flyers, business professionals. Airport proximity premium 15-20%. Gated communities, villas.</p></div>
+<div class="insight-card premium"><h4>🛍️ Retail & Entertainment</h4><div class="metric">Airport City Development</div><p>Malls, multiplexes, restaurants. Transit passengers. Entertainment zones. 24/7 economy.</p></div>
+</div>
+</div>
+</div>
+
+<!-- ============ ALL SECTORS TAB ============ -->
+<div id="tab-sectors" class="tab-content">
+<div class="section-card">
+<h2>🏭 All Sectors Development - Complete Ecosystem</h2>
+
+<h3>🏥 Healthcare Sector</h3>
+<div class="insight-grid">
+<div class="insight-card"><h4>🏥 12 Multi-Specialty Hospitals</h4><div class="metric">₹2,500 Cr Investment</div><p>5 under construction. 1000+ bed capacity. AIIMS, Fortis, Apollo entering. Medical tourism hub.</p></div>
+<div class="insight-card"><h4>💊 Pharma & Biotech Parks</h4><div class="metric">Sitapura SEZ</div><p>Generic medicine manufacturing. Research labs. Export hub. $500M annual turnover target.</p></div>
+<div class="insight-card"><h4>🧬 Wellness & Ayurveda</h4><div class="metric">Rajasthan Heritage</div><p>Ayurvedic centers, yoga retreats. International patients. Wellness tourism. $200M market.</p></div>
+</div>
+
+<h3 style="margin-top:25px">🏭 Manufacturing Sector</h3>
+<div class="insight-grid">
+<div class="insight-card future"><h4>🚗 Auto Components</h4><div class="metric">₹15,000 Cr Industry</div><p>Tier-1, Tier-2 suppliers. EV components. Export hub. 50,000 jobs. Delhi-Mumbai corridor benefit.</p></div>
+<div class="insight-card future"><h4>💎 Gems & Jewellery</h4><div class="metric">$2.5B Export</div><p>World's largest gem cutting. 30,000 units. SEZ benefit. International buyers hub. Johari Bazaar legacy.</p></div>
+<div class="insight-card future"><h4>🧵 Textile & Handicraft</h4><div class="metric">$1.8B Export</div><p>Block printing, bandhani, lehriya. Global fashion. Handloom clusters. Artisan employment.</p></div>
+<div class="insight-card future"><h4>🔋 Renewable Energy</h4><div class="metric">5 GW by 2030</div><p>Solar panel manufacturing. Wind energy. Green hydrogen. Carbon neutral industries.</p></div>
+<div class="insight-card future"><h4>📱 Electronics & IT Hardware</h4><div class="metric">₹8,000 Cr Target</div><p>Mobile manufacturing. Semiconductor assembly. PLI scheme benefit. Export oriented.</p></div>
+<div class="insight-card future"><h4>🛡️ Defense Manufacturing</h4><div class="metric">₹10,000 Cr Corridor</div><p>Aerospace components. Drones. Military equipment. High-tech jobs. Strategic importance.</p></div>
+</div>
+
+<h3 style="margin-top:25px">💼 Entrepreneur & Startup Sector</h3>
+<div class="insight-grid">
+<div class="insight-card tech"><h4>🚀 Startup Ecosystem</h4><div class="metric">2,500+ Startups</div><p>IT, SaaS, e-commerce, edtech. 15 incubators. ₹500 Cr VC funding. Unicorn pipeline.</p></div>
+<div class="insight-card tech"><h4>🏢 Co-working Spaces</h4><div class="metric">50 Lakh sqft</div><p>WeWork, 91springboard, local players. Freelancers, SMEs. Flexible workspace. Community hubs.</p></div>
+<div class="insight-card tech"><h4>🎓 Skill Development</h4><div class="metric">5 Lakh Youth/Year</div><p>IT training, vocational courses. Industry-ready workforce. Placement guarantee. Global opportunities.</p></div>
+</div>
+
+<h3 style="margin-top:25px">🏛️ Tourism Sector</h3>
+<div class="insight-grid">
+<div class="insight-card premium"><h4>🏰 Heritage Tourism</h4><div class="metric">1.2 Cr Tourists/Year</div><p>Amber Fort, City Palace, Hawa Mahal. UNESCO sites. Heritage hotels. Cultural experiences.</p></div>
+<div class="insight-card premium"><h4>🕌 Pilgrimage Tourism</h4><div class="metric">Ajmer-Pushkar Circuit</div><p>Khwaja Moinuddin Chishti Dargah. Pushkar Lake. Brahma Temple. Religious tourism boom.</p></div>
+<div class="insight-card premium"><h4>🏞️ Eco & Adventure</h4><div class="metric">Sariska, Sambhar</div><p>Tiger reserve, salt lake. Bird watching. Desert safari. Adventure sports. Nature tourism.</p></div>
+<div class="insight-card premium"><h4>🎭 Cultural & Events</h4><div class="metric">International Festivals</div><p>Kite festival, literature fest, music concerts. Global events. Cultural capital. Year-round calendar.</p></div>
+</div>
+
+<h3 style="margin-top:25px">🎓 Education Sector</h3>
+<div class="insight-grid">
+<div class="insight-card"><h4>🏛️ IIT, IIM, NIT, MNIT</h4><div class="metric">Premier Institutes</div><p>World-class technical education. Research output. Startup incubation. Talent pool creation.</p></div>
+<div class="insight-card"><h4>🎓 3 International Universities</h4><div class="metric">2026-2028 Launch</div><p>Foreign collaborations. Global curriculum. International students. Research partnerships.</p></div>
+<div class="insight-card"><h4>📚 Student Housing</h4><div class="metric">4.5 Lakh Students</div><p>PG, hostels, rental apartments. Jagatpura, Malviya Nagar demand. Stable rental income.</p></div>
+</div>
+</div>
+</div>
+
+<!-- ============ FRUITS & VEGETABLES ZONE TAB ============ -->
+<div id="tab-fruits" class="tab-content">
+<div class="section-card">
+<h2>🍎 Fruits & Vegetables Zone - Agricultural Excellence</h2>
+<p style="color:#666;margin-bottom:15px">Jaipur surrounding areas me proposed F&V zones - organic farming, food processing, export hub, cold chain infrastructure.</p>
+
+<div class="insight-grid">
+<div class="insight-card future"><h4>🌾 Organic Farming Zone</h4><div class="metric">5,000 Hectare</div><p>Dausa, Tonk, Alwar borders. Chemical-free farming. Export quality produce. Premium pricing 30-50% higher. EU, USA markets.</p></div>
+<div class="insight-card future"><h4>🍅 Vegetable Processing Hub</h4><div class="metric">Sitapura SEZ</div><p>Dehydration, freezing, canning. Value addition. 100+ processing units. Employment 25,000+. Export oriented.</p></div>
+<div class="insight-card future"><h4>🍊 Fruit Orchard Belt</h4><div class="metric">Amer-Virat Nagar</div><p>Kinnow, guava, ber orchards. Agritourism. Farm stays. Pick-your-own experiences. Weekend tourism.</p></div>
+<div class="insight-card future"><h4>❄️ Cold Chain Infrastructure</h4><div class="metric">₹1,200 Cr Investment</div><p>Cold storage, reefer trucks. Temperature-controlled logistics. 50+ cold storage facilities. Reduce wastage 40% to 10%.</p></div>
+<div class="insight-card future"><h4>📦 Export Hub</h4><div class="metric">$500M Annual</div><p>Fresh produce export. Middle East, Europe, SE Asia. Airport cargo. Quality certification. Global supply chain.</p></div>
+<div class="insight-card future"><h4>🏪 Farmer Markets & Retail</h4><div class="metric">50 Modern Mandis</div><p>Organic bazaars. Direct farmer-consumer. E-commerce integration. Premium pricing. Traceability.</p></div>
+</div>
+
+<h3 style="margin-top:25px">📊 F&V Zone ROI Analysis</h3>
+<table class="distance-table">
+<thead><tr><th>Zone Type</th><th>Location</th><th>Investment/Acre</th><th>Annual Return</th><th>5-Yr ROI</th><th>10-Yr ROI</th><th>30-Yr Vision</th></tr></thead>
+<tbody>
+<tr><td>Organic Farm</td><td>Dausa Road</td><td>₹8 Lakh</td><td>₹2.5 Lakh</td><td>+120%</td><td>+280%</td><td class="future">₹50L+/acre</td></tr>
+<tr><td>Food Processing</td><td>Sitapura</td><td>₹2 Cr/unit</td><td>₹60 Lakh</td><td>+180%</td><td>+450%</td><td class="future">₹25 Cr/unit</td></tr>
+<tr><td>Cold Storage</td><td>Highway Adjacent</td><td>₹5 Cr</td><td>₹1.5 Cr</td><td>+150%</td><td>+380%</td><td class="future">₹40 Cr</td></tr>
+<tr><td>Agritourism Farm</td><td>Amer Road</td><td>₹15 Lakh</td><td>₹5 Lakh</td><td>+200%</td><td>+550%</td><td class="future">₹1 Cr+/acre</td></tr>
+<tr><td>Fruit Orchard</td><td>Virat Nagar</td><td>₹10 Lakh</td><td>₹3 Lakh</td><td>+140%</td><td>+320%</td><td class="future">₹60L/acre</td></tr>
+</tbody>
+</table>
+
+<h3 style="margin-top:25px">🎯 Investment Opportunities</h3>
+<ul class="checklist">
+<li>✅ Agricultural land kharido - 5-10 year hold for conversion</li>
+<li>✅ Food processing units me invest karo - PLI scheme benefit</li>
+<li>✅ Cold chain infrastructure - evergreen demand</li>
+<li>✅ Organic farming - premium pricing, export market</li>
+<li>✅ Agritourism farm stays - weekend tourism boom</li>
+<li>✅ Farmer producer companies (FPCs) - collective strength</li>
+<li>✅ E-commerce agri platforms - digital integration</li>
+<li class="warning">⚠️ Agricultural land conversion rules samjho</li>
+<li class="critical">🚨 Water availability verify karo - critical factor</li>
+</ul>
+</div>
+</div>
+
+<!-- ============ 300FT ROADS TAB ============ -->
+<div id="tab-300ft" class="tab-content">
+<div class="section-card">
+<h2>🛤️ 300 Feet Roads - Complete Network Analysis</h2>
+<p style="color:#666;margin-bottom:15px">Jaipur me 300 feet wide main roads ka complete network - present aur proposed. Har road ke dono taraf commercial opportunities.</p>
+
+<h3>🛣️ Existing 300ft Roads (12 Total)</h3>
+<table class="distance-table">
+<thead><tr><th>Road Name</th><th>Direction</th><th>Length</th><th>Connects</th><th>Avg Rate/sqft</th><th>5-Yr ROI</th><th>Status</th></tr></thead>
+<tbody>
+<tr class="hot"><td>Jagatpura Road</td><td>🧭 SE</td><td>15 km</td><td>Center to Lalsot</td><td>₹6,800</td><td>+90%</td><td>🔥 Hottest</td></tr>
+<tr class="hot"><td>Ajmer Road</td><td>🧭 SW</td><td>25 km</td><td>Center to Ajmer</td><td>₹4,500</td><td>+85%</td><td>🔥 High Growth</td></tr>
+<tr class="hot"><td>Tonk Road</td><td>🧭 East</td><td>20 km</td><td>Center to Tonk</td><td>₹5,500</td><td>+80%</td><td>🔥 Airport Impact</td></tr>
+<tr class="premium"><td>Amer Road</td><td>🧭 North</td><td>18 km</td><td>Center to Sikar</td><td>₹7,500</td><td>+75%</td><td>💎 Tourism</td></tr>
+<tr class="premium"><td>Delhi Road</td><td>🧭 NE</td><td>22 km</td><td>Center to Delhi</td><td>₹4,100</td><td>+95%</td><td>💎 Expressway</td></tr>
+<tr><td>Mansarovar Road</td><td>🧭 West</td><td>12 km</td><td>Center to Ring Road</td><td>₹6,200</td><td>+65%</td><td>✅ Established</td></tr>
+<tr><td>Shastri Nagar Road</td><td>🧭 West</td><td>10 km</td><td>Center to Jhotwara</td><td>₹7,000</td><td>+60%</td><td>✅ Mature</td></tr>
+<tr><td>Sikar Road</td><td>🧭 NW</td><td>15 km</td><td>Center to Ring Road</td><td>₹4,800</td><td>+70%</td><td>✅ Developing</td></tr>
+<tr><td>Malviya Nagar Road</td><td>🧭 South</td><td>8 km</td><td>Center to Durgapura</td><td>₹8,500</td><td>+55%</td><td>✅ Premium</td></tr>
+<tr><td>Vaishali Nagar Road</td><td>🧭 SW</td><td>10 km</td><td>Center to Mansarovar</td><td>₹6,500</td><td>+65%</td><td>✅ Established</td></tr>
+<tr><td>Marg Road</td><td>🧭 Central</td><td>5 km</td><td>Ajmeri Gate Circle</td><td>₹12,000</td><td>+45%</td><td>💎 Heritage</td></tr>
+<tr><td>MI Road</td><td>🧭 Central</td><td>4 km</td><td>Sindhi Camp to Statue Circle</td><td>₹15,000</td><td>+40%</td><td>💎 Prime</td></tr>
+</tbody>
+</table>
+
+<h3 style="margin-top:25px">🚀 Proposed 300ft Roads (8 New)</h3>
+<table class="distance-table">
+<thead><tr><th>Road Name</th><th>Direction</th><th>Length</th><th>Purpose</th><th>Expected Rate</th><th>Timeline</th><th>Impact</th></tr></thead>
+<tbody>
+<tr class="future"><td>Outer Ring Road 300ft</td><td>🔄 Circular</td><td>85 km</td><td>Decongestion</td><td>₹3,500</td><td>2027-2030</td><td>🚀 Massive</td></tr>
+<tr class="future"><td>Expressway Link Road</td><td>🧭 NE</td><td>30 km</td><td>DMIC Connect</td><td>₹2,800</td><td>2026-2028</td><td>🚀 High</td></tr>
+<tr class="future"><td>Airport Express Road</td><td>🧭 South</td><td>18 km</td><td>Fast Airport Access</td><td>₹5,500</td><td>2026-2027</td><td>🚀 High</td></tr>
+<tr class="future"><td>SEZ Connector</td><td>🧭 East</td><td>25 km</td><td>Sitapura Link</td><td>₹3,200</td><td>2027-2029</td><td>🚀 High</td></tr>
+<tr class="future"><td>Tourism Corridor</td><td>🧭 North</td><td>35 km</td><td>Amer-Pushkar Link</td><td>₹3,800</td><td>2028-2030</td><td>🚀 Medium</td></tr>
+<tr class="future"><td>Industrial Belt Road</td><td>🧭 West</td><td>40 km</td><td>RIICO Connect</td><td>₹2,500</td><td>2027-2029</td><td>🚀 High</td></tr>
+<tr class="future"><td>Heritage Circuit Road</td><td>🔄 Circular</td><td>50 km</td><td>Tourism Circuit</td><td>₹4,200</td><td>2028-2031</td><td>🚀 Medium</td></tr>
+<tr class="future"><td>Future City Boulevard</td><td>🧭 SE</td><td>45 km</td><td>New Township</td><td>₹2,200</td><td>2029-2032</td><td>🚀 Massive</td></tr>
+</tbody>
+</table>
+
+<h3 style="margin-top:25px">💰 300ft Road Commercial Opportunities</h3>
+<div class="insight-grid">
+<div class="insight-card hot"><h4>🏬 Highway Retail</h4><div class="metric">₹80-150/sqft/month</div><p>Petrol pumps, restaurants, showrooms. High visibility. 24/7 business. Footfall guaranteed. Premium rentals.</p></div>
+<div class="insight-card hot"><h4>🏢 Office Complexes</h4><div class="metric">₹50-100/sqft/month</div><p>Corporate offices, IT parks. Highway accessibility. Employee convenience. Premium tenants.</p></div>
+<div class="insight-card premium"><h4>🏨 Hotels & Motels</h4><div class="metric">₹60-120/sqft/month</div><p>Transit hotels, business stays. Highway visibility. Tourist footfall. Long-term leases.</p></div>
+<div class="insight-card future"><h4>🏭 Warehousing</h4><div class="metric">₹25-50/sqft/month</div><p>Logistics hubs, distribution centers. E-commerce fulfillment. Truck accessibility. Long-term stable.</p></div>
+<div class="insight-card future"><h4>🛍️ Shopping Malls</h4><div class="metric">₹100-200/sqft/month</div><p>Destination malls. Highway visibility. Catchment area large. Premium brands. High rentals.</p></div>
+<div class="insight-card future"><h4>🏥 Healthcare Facilities</h4><div class="metric">₹70-140/sqft/month</div><p>Hospitals, diagnostic centers. Emergency access. Visibility. Large catchment. Premium segment.</p></div>
+</div>
+</div>
+</div>
+
+<!-- ============ PROPERTIES TAB ============ -->
+<div id="tab-properties" class="tab-content">
+<div class="section-card">
+<h2>🏘️ Properties by Distance from Ajmeri Gate</h2>
+
+<h3>🏢 0-10 km - Premium Zone</h3>
+<div class="property-grid">
+<div class="property-card"><h4>Mahima Meera Heights</h4><div class="property-meta">📍 Jagatpura (8km) | 🏢 Mahima</div><div class="property-meta">🏠 2/3 BHK | 📐 1150-1650 sqft</div><div class="property-price">₹45L - ₹72L</div><div class="property-tags"><span class="tag hot">🔥 Hot</span><span class="tag distance">8km</span></div></div>
+<div class="property-card"><h4>Ashiana Umang Phase 3</h4><div class="property-meta">📍 SEZ (18km) | 🏢 Ashiana</div><div class="property-meta">🏠 2/3 BHK | 📐 1100-1600 sqft</div><div class="property-price">₹42L - ₹68L</div><div class="property-tags"><span class="tag future">🚀 Airport</span><span class="tag distance">18km</span></div></div>
+<div class="property-card"><h4>Mangalam Skyline</h4><div class="property-meta">📍 Ajmer Road (15km) | 🏢 Mangalam</div><div class="property-meta">🏠 2/3/4 BHK | 📐 1050-2100 sqft</div><div class="property-price">₹38L - ₹85L</div><div class="property-tags"><span class="tag hot">🔥 Hot</span><span class="tag distance">15km</span></div></div>
+</div>
+
+<h3 style="margin-top:25px">🏬 10-25 km - Sweet Spot</h3>
+<div class="property-grid">
+<div class="property-card"><h4>Landcraft Sky Villas</h4><div class="property-meta">📍 Jagatpura Ext (15km) | 🏢 Landcraft</div><div class="property-meta">🏡 4 BHK Villa | 📐 3000-4500 sqft</div><div class="property-price">₹2.5Cr - ₹4.5Cr</div><div class="property-tags"><span class="tag premium">💎 Luxury</span><span class="tag distance">15km</span></div></div>
+<div class="property-card"><h4>Mahima Elanza Plots</h4><div class="property-meta">📍 Ajmer Road (20km) | 🏢 Mahima</div><div class="property-meta">📐 100-300 sqyrd</div><div class="property-price">₹35L - ₹1.2Cr</div><div class="property-tags"><span class="tag future">🚀 Growth</span><span class="tag distance">20km</span></div></div>
+</div>
+
+<h3 style="margin-top:25px">🌾 25-50 km - High Growth</h3>
+<div class="property-grid">
+<div class="property-card"><h4>Kotputli Industrial Plots</h4><div class="property-meta">📍 Delhi Road (45km) | 🏢 RIICO</div><div class="property-meta">📐 1000-5000 sqyrd</div><div class="property-price">₹50L - ₹3Cr</div><div class="property-tags"><span class="tag future">🚀 DMIC</span><span class="tag distance">45km</span></div></div>
+<div class="property-card"><h4>Shahpura Township</h4><div class="property-meta">📍 Ajmer Road (45km) | 🏢 Multiple</div><div class="property-meta">📐 150-400 sqyrd</div><div class="property-price">₹20L - ₹80L</div><div class="property-tags"><span class="tag future">🚀 Satellite</span><span class="tag distance">45km</span></div></div>
+<div class="property-card"><h4>Farmhouse Plots</h4><div class="property-meta">📍 Dausa Road (30km) | 🌾 Multiple</div><div class="property-meta">🌾 1-10 Acres</div><div class="property-price">₹25L - ₹3Cr/acre</div><div class="property-tags"><span class="tag future">🚀 Agritourism</span><span class="tag distance">30km</span></div></div>
+</div>
+</div>
+</div>
+
+<!-- ============ CALCULATORS TAB ============ -->
+<div id="tab-calculators" class="tab-content">
+<div class="section-card">
+<h2>🧮 Smart Calculators - Distance-Based ROI</h2>
+
+<div class="calculator-grid">
+<div class="calc-box radial">
+<h3>📏 Distance-Based ROI Calculator</h3>
+<div class="calc-input"><label>Distance from Ajmeri Gate (km)</label><input type="number" id="distCalc" value="15"></div>
+<div class="calc-input"><label>Investment Amount (₹)</label><input type="number" id="distInvest" value="5000000"></div>
+<div class="calc-input"><label>Investment Period (Years)</label><input type="number" id="distYears" value="10"></div>
+<div class="calc-input"><label>Property Type</label>
+<select id="distType">
+<option value="residential">Residential</option>
+<option value="commercial">Commercial</option>
+<option value="plot">Plot/Land</option>
+<option value="agricultural">Agricultural</option>
+<option value="industrial">Industrial</option>
+</select></div>
+<button class="calc-btn radial" onclick="calculateDistanceROI()">📏 Calculate ROI</button>
+<div class="calc-result radial" id="distResult" style="display:none">
+<div class="detail">📊 Expected CAGR:</div><div class="big-number" id="distCAGR">0%</div>
+<div class="detail">💰 Future Value:</div><div class="big-number" id="distFuture">₹0</div>
+<div class="detail">📈 Total Profit:</div><div class="big-number" id="distProfit">₹0</div>
+<div class="detail">🎯 ROI Multiple:</div><div class="big-number" id="distMultiple">0x</div>
+<div class="detail">💵 Monthly Rental (Est):</div><div class="big-number" id="distRental">₹0</div>
+<div class="detail">📊 Rental Yield:</div><div class="big-number" id="distYield">0%</div>
+</div>
+</div>
+
+<div class="calc-box">
+<h3>🏦 Home Loan Calculator</h3>
+<div class="calc-input"><label>Loan Amount (₹)</label><input type="number" id="loanAmount" value="5000000"></div>
+<div class="calc-input"><label>Interest Rate (%)</label><input type="number" id="interestRate" value="8.4" step="0.1"></div>
+<div class="calc-input"><label>Tenure (Years)</label><input type="number" id="loanTenure" value="20"></div>
+<button class="calc-btn" onclick="calculateLoan()">💰 Calculate EMI</button>
+<div class="calc-result" id="loanResult" style="display:none">
+<div class="detail">📅 Monthly EMI:</div><div class="big-number" id="emiAmount">₹0</div>
+<div class="detail">💵 Total Interest:</div><div class="big-number" id="totalInterest">₹0</div>
+<div class="detail">💰 Total Payment:</div><div class="big-number" id="totalPayment">₹0</div>
+</div>
+</div>
+
+<div class="calc-box">
+<h3>📈 Compound Growth Calculator</h3>
+<div class="calc-input"><label>Initial Investment (₹)</label><input type="number" id="compoundInitial" value="1000000"></div>
+<div class="calc-input"><label>Annual Growth (%)</label><input type="number" id="compoundRate" value="18" step="0.5"></div>
+<div class="calc-input"><label>Years</label><input type="number" id="compoundYears" value="30"></div>
+<div class="calc-input"><label>Monthly Addition (₹)</label><input type="number" id="compoundMonthly" value="10000"></div>
+<button class="calc-btn" onclick="calculateCompound()">📈 Calculate</button>
+<div class="calc-result" id="compoundResult" style="display:none">
+<div class="detail">💰 Final Value:</div><div class="big-number" id="compoundFinal">₹0</div>
+<div class="detail">💵 Total Invested:</div><div class="big-number" id="compoundInvested">₹0</div>
+<div class="detail">📈 Wealth Created:</div><div class="big-number" id="compoundCreated">₹0</div>
+<div class="detail">🎯 Multiple:</div><div class="big-number" id="compoundMultiple">0x</div>
+</div>
+</div>
+
+<div class="calc-box">
+<h3>🛣️ Highway Investment Analyzer</h3>
+<div class="calc-input"><label>Highway Name</label>
+<select id="highwayCalc">
+<option value="jagatpura">Jagatpura Road (SE)</option>
+<option value="ajmer">Ajmer Road (SW)</option>
+<option value="delhi">Delhi Road (NE)</option>
+<option value="tonk">Tonk Road (East)</option>
+<option value="amer">Amer Road (North)</option>
+<option value="airport">Airport Road (South)</option>
+</select></div>
+<div class="calc-input"><label>Distance from Center (km)</label><input type="number" id="highwayDist" value="15"></div>
+<div class="calc-input"><label>Investment (₹)</label><input type="number" id="highwayInvest" value="3000000"></div>
+<div class="calc-input"><label>Hold Period (Years)</label><input type="number" id="highwayYears" value="10"></div>
+<button class="calc-btn" onclick="calculateHighway()">🛣️ Analyze</button>
+<div class="calc-result" id="highwayResult" style="display:none">
+<div class="detail">📊 Highway CAGR:</div><div class="big-number" id="highwayCAGR">0%</div>
+<div class="detail">💰 Future Value:</div><div class="big-number" id="highwayFuture">₹0</div>
+<div class="detail">🎯 Infrastructure Boost:</div><div class="big-number" id="highwayBoost">0%</div>
+<div class="detail">🏆 Investment Grade:</div><div class="big-number" id="highwayGrade">-</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ============ 60-YEAR REPORTS TAB ============ -->
+<div id="tab-reports" class="tab-content">
+<div class="section-card">
+<h2>📊 60-Year Ground Reports (1966-2086)</h2>
+
+<div class="report-tabs">
+<div class="report-tab" data-report="past1">📜 1966-1996</div>
+<div class="report-tab" data-report="past2">📜 1996-2016</div>
+<div class="report-tab" data-report="recent">🔥 2016-2026</div>
+<div class="report-tab active" data-report="current">📍 Current 2026</div>
+<div class="report-tab" data-report="near">🔮 2026-2036</div>
+<div class="report-tab" data-report="mid">🔮 2036-2056</div>
+<div class="report-tab" data-report="far">🔮 2056-2086</div>
+</div>
+
+<div id="report-past1" class="report-content">
+<div class="report-item"><div class="date">📅 1966-1976</div><div class="title">Foundation Era</div><div class="desc">Jaipur population 5 Lakh. Walled city dominant. MI Road, Marg Road prime. Rate: ₹50-100/sqft. Industrial areas develop (Sitapura, Vishwakarma).</div></div>
+<div class="report-item"><div class="date">📅 1976-1986</div><div class="title">Expansion Phase</div><div class="desc">Mansarovar, Vaishali Nagar develop. JDA established 1982. Population 10 Lakh. Rate: ₹150-300/sqft. First ring roads planned.</div></div>
+<div class="report-item"><div class="date">📅 1986-1996</div><div class="title">Modernization</div><div class="desc">Malviya Nagar, Sodala develop. IT sector entry. Population 15 Lakh. Rate: ₹400-800/sqft. Tourism boom starts.</div></div>
+</div>
+
+<div id="report-past2" class="report-content">
+<div class="report-item"><div class="date">📅 1996-2006</div><div class="title">Liberalization Impact</div><div class="desc">Jagatpura, Ajmer Road develop. MNC entry. Population 22 Lakh. Rate: ₹800-2,500/sqft. SEZ announced. First townships.</div></div>
+<div class="report-item"><div class="date">📅 2006-2016</div><div class="title">Metro City Journey</div><div class="desc">Metro Phase 1 start (2015). Ring Road development. Population 32 Lakh. Rate: ₹2,500-5,500/sqft. IT boom. International airport.</div></div>
+</div>
+
+<div id="report-recent" class="report-content">
+<div class="report-item"><div class="date">📅 2016-2021</div><div class="title">Smart City Era</div><div class="desc">Smart City mission. Metro operational. Population 38 Lakh. Rate: ₹3,500-6,000/sqft. RERA implementation. Demonetization impact.</div></div>
+<div class="report-item"><div class="date">📅 2021-2026</div><div class="title">Post-Pandemic Boom</div><div class="desc">Remote work boost. NRI investment +35%. Population 42 Lakh. Rate: ₹4,200-7,500/sqft. Expressway announcements. 24 new launches.</div></div>
+</div>
+
+<div id="report-current" class="report-content active">
+<div class="report-item"><div class="date">📅 December 2026</div><div class="title">Current Status</div><div class="desc">Population: 42.2 Lakh | Avg Rate: ₹4,850/sqft | Active Projects: 847 | RERA Verified: 312 | YoY Growth: +18.5% | Metro Phase 2: 65% | Airport Expansion: In Progress | FDI: $12.5B cumulative</div></div>
+<div class="report-item"><div class="date">📊 Hot Corridors</div><div class="title">Top Performing</div><div class="desc">1. Jagatpura (+22% CAGR) | 2. Delhi Road (+25% CAGR) | 3. Tonk Road (+20% CAGR) | 4. Airport Zone (+25% CAGR) | 5. Kotputli (+30% CAGR)</div></div>
+</div>
+
+<div id="report-near" class="report-content">
+<div class="report-item"><div class="date">🔮 2026-2030</div><div class="title">Metro Completion Phase</div><div class="desc">Metro Phase 2, 3 operational. Airport expansion complete. Population: 48 Lakh. Rate: ₹6,500-9,500/sqft. Expressway partial operational. +18% avg CAGR.</div></div>
+<div class="report-item"><div class="date">🔮 2030-2036</div><div class="title">Expressway Era</div><div class="desc">Delhi-Mumbai expressway fully operational. Semi-high speed rail. Population: 55 Lakh. Rate: ₹9,500-15,000/sqft. Smart city complete. +20% avg CAGR.</div></div>
+</div>
+
+<div id="report-mid" class="report-content">
+<div class="report-item"><div class="date">🔮 2036-2046</div><div class="title">Global City Status</div><div class="desc">Population: 65 Lakh. Rate: ₹15,000-35,000/sqft. International business hub. 5 int'l universities. Medical tourism. +18% avg CAGR.</div></div>
+<div class="report-item"><div class="date">🔮 2046-2056</div><div class="title">Developed Economy</div><div class="desc">Population: 75 Lakh. Rate: ₹35,000-80,000/sqft. Tech superpower. Green city. Hyperloop connected. +15% avg CAGR.</div></div>
+</div>
+
+<div id="report-far" class="report-content">
+<div class="report-item"><div class="date">🔮 2056-2076</div><div class="title">Mega City Era</div><div class="desc">Population: 90 Lakh. Rate: ₹80,000-2L/sqft. Flying cars, AI-managed. Climate adaptive. Space tourism link. +12% avg CAGR.</div></div>
+<div class="report-item"><div class="date">🔮 2076-2086</div><div class="title">Legacy Century</div><div class="desc">Population: 1 Cr+. Rate: ₹2L-5L/sqft. World's top 10 cities. Generational wealth established. Legacy families dominate. +10% avg CAGR.</div></div>
+</div>
+
+<h3 style="margin-top:25px">📈 60-Year Growth Projection</h3>
+<table class="distance-table">
+<thead><tr><th>Year</th><th>Population</th><th>Avg Rate/sqft</th><th>GDP Contribution</th><th>Global Rank</th><th>Key Milestone</th></tr></thead>
+<tbody>
+<tr><td>1966</td><td>5 Lakh</td><td>₹75</td><td>₹200 Cr</td><td>Regional</td><td>Foundation</td></tr>
+<tr><td>1996</td><td>18 Lakh</td><td>₹600</td><td>₹8,000 Cr</td><td>National</td><td>Liberalization</td></tr>
+<tr><td>2026</td><td>42 Lakh</td><td>₹4,850</td><td>₹1.2 Lakh Cr</td><td>Top 10 India</td><td>Smart City</td></tr>
+<tr><td>2036</td><td>55 Lakh</td><td>₹12,000</td><td>₹3 Lakh Cr</td><td>Top 5 India</td><td>Expressway Era</td></tr>
+<tr><td>2056</td><td>75 Lakh</td><td>₹55,000</td><td>₹12 Lakh Cr</td><td>Global Top 50</td><td>Developed City</td></tr>
+<tr><td>2086</td><td>1 Cr+</td><td>₹3.5 Lakh</td><td>₹60 Lakh Cr</td><td>Global Top 20</td><td>Legacy Century</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<!-- ============ GLOBAL TAB ============ -->
+<div id="tab-global" class="tab-content">
+<div class="section-card">
+<h2>🌍 Global Impact on Jaipur</h2>
+<div class="global-grid">
+<div class="global-card positive"><h4>🇮🇳 India GDP</h4><div class="global-value">+6.8%</div><div class="global-impact">$5T by 2027. Tier-2 hub benefit.</div></div>
+<div class="global-card positive"><h4>🏛️ G20 Impact</h4><div class="global-value">+12% Tourism</div><div class="global-impact">NRI +35%. Global trust.</div></div>
+<div class="global-card positive"><h4>🇨🇳 China+1</h4><div class="global-value">Mfg Shift</div><div class="global-impact">SEZ +28%. Manufacturing hub.</div></div>
+<div class="global-card positive"><h4>🌐 NRI Remittances</h4><div class="global-value">$125B</div><div class="global-impact">Rajasthan 8%. Property demand.</div></div>
+<div class="global-card positive"><h4>💻 IT Growth</h4><div class="global-value">+8.5%</div><div class="global-impact">Jagatpura surge. Tech hub.</div></div>
+<div class="global-card neutral"><h4>💵 US Fed</h4><div class="global-value">4.25%</div><div class="global-impact">Home loans stable 8.4-8.7%.</div></div>
+<div class="global-card neutral"><h4>🛢️ Crude</h4><div class="global-value">$78</div><div class="global-impact">Construction cost stable.</div></div>
+<div class="global-card negative"><h4>🌍 Geopolitical</h4><div class="global-value">Risk</div><div class="global-impact">Cement/steel volatile.</div></div>
+</div>
+</div>
+</div>
+
+<!-- ============ ELITE TAB ============ -->
+<div id="tab-elite" class="tab-content">
+<div class="section-card">
+<h2>👑 Global Elite Strategies</h2>
+<div class="insight-grid">
+<div class="insight-card elite"><h4>🎯 Billionaire Principle #1</h4><div class="metric">Think in Decades</div><p>Mukesh Ambani: 60-year vision. Aaj ka investment, 2086 me legacy. Patience + Vision = Empire.</p></div>
+<div class="insight-card elite"><h4>🏗️ Principle #2</h4><div class="metric">Build Systems</div><p>Elon Musk: Ecosystem banata hai. Properties + rentals + development + REITs. Scalable wealth.</p></div>
+<div class="insight-card elite"><h4>🌍 Principle #3</h4><div class="metric">Global Diversify</div><p>Jeff Bezos: Amazon global. India + International mix. LRS $250K/year abroad.</p></div>
+<div class="insight-card elite"><h4>💡 Principle #4</h4><div class="metric">Asymmetric Bets</div><p>Warren Buffett: High upside, limited downside. Jaipur emerging areas early entry.</p></div>
+<div class="insight-card elite"><h4>🏦 Principle #5</h4><div class="metric">Leverage OPM</div><p>80% bank money. Debt as weapon. Billionaires use debt smartly.</p></div>
+<div class="insight-card elite"><h4>🎓 Principle #6</h4><div class="metric">Continuous Learning</div><p>Bill Gates: 50 books/year. Market, tech, policies track. Knowledge = wealth edge.</p></div>
+</div>
+</div>
+</div>
+
+<!-- ============ TECH TAB ============ -->
+<div id="tab-tech" class="tab-content">
+<div class="section-card">
+<h2>🚀 Future Tech Impact (2026-2086)</h2>
+<div class="insight-grid">
+<div class="insight-card tech"><h4>🤖 AI Buildings</h4><div class="metric">₹15L Cr by 2030</div><p>Smart HVAC, security, energy. 30-40% savings. AI-enabled premium.</p></div>
+<div class="insight-card tech"><h4>🌐 IoT Homes</h4><div class="metric">30B Devices</div><p>Connected everything. Predictive maintenance. 15-20% premium.</p></div>
+<div class="insight-card tech"><h4>⚡ EV Revolution</h4><div class="metric">30% by 2030</div><p>Charging mandatory. Parking redesign. EV-ready premium.</p></div>
+<div class="insight-card tech"><h4>🔗 Blockchain</h4><div class="metric">$16B by 2030</div><p>Fractional ownership. Smart contracts. Fraud-proof titles.</p></div>
+<div class="insight-card tech"><h4>🏗️ 3D Printing</h4><div class="metric">50% Cost Cut</div><p>24-hour homes. Affordable housing. Sustainable construction.</p></div>
+<div class="insight-card tech"><h4>🌱 Green Tech</h4><div class="metric">Net Zero 2070</div><p>Solar roofs. Rainwater. Green materials. 20-30% premium.</p></div>
+<div class="insight-card tech"><h4>🚁 Flying Cars</h4><div class="metric">2030 Launch</div><p>Vertiports. Rooftop value surge. 10-min commutes.</p></div>
+<div class="insight-card tech"><h4>🧬 Biotech Homes</h4><div class="metric">$2T by 2030</div><p>Air purification. Health monitoring. Senior living boom.</p></div>
+</div>
+</div>
+</div>
+
+<!-- ============ FREEDOM TAB ============ -->
+<div id="tab-freedom" class="tab-content">
+<div class="section-card">
+<h2>🕊️ Financial Freedom Blueprint</h2>
+<div class="insight-grid">
+<div class="insight-card future"><h4>💰 Good Debt Strategy</h4><div class="metric">80% Bank Money</div><p>₹20L down se ₹1Cr property. 15% appreciation = 75% return. Leverage power.</p></div>
+<div class="insight-card future"><h4>📈 Passive Income</h4><div class="metric">Rent > EMI</div><p>Positive cash flow. Monthly income bina kaam. Financial freedom foundation.</p></div>
+<div class="insight-card future"><h4>🏢 Business Expansion</h4><div class="metric">Scale Fast</div><p>Business loan se expansion. Revenue > Interest. Smart debt = empire.</p></div>
+<div class="insight-card future"><h4>📊 Portfolio Diversify</h4><div class="metric">Multiple Assets</div><p>Multiple properties, loans. Risk kam, returns zyada. Geographic spread.</p></div>
+</div>
+</div>
+</div>
+
+<!-- ============ LEGACY TAB ============ -->
+<div id="tab-legacy" class="tab-content">
+<div class="section-card">
+<h2>💎 Legacy Wealth Intelligence</h2>
+<div class="insight-grid">
+<div class="insight-card premium"><h4>🔥 Replacement Cost</h4><div class="metric">+8-12% annually</div><p>Construction mehnga = purani property mehngi. Natural inflation hedge.</p></div>
+<div class="insight-card premium"><h4>📈 Scarcity Premium</h4><div class="metric">Land ≠ Infinite</div><p>Prime area aur nahi ban sakta. Exponential value long-term.</p></div>
+<div class="insight-card premium"><h4>💰 Dual Income</h4><div class="metric">Rental + Appreciation</div><p>Monthly rental (5-8% badhta hai) + Capital appreciation (15-25%).</p></div>
+<div class="insight-card premium"><h4>🏦 Leverage Power</h4><div class="metric">80% Bank Money</div><p>₹20L down se ₹1Cr property. Appreciation pure ₹1Cr par.</p></div>
+<div class="insight-card premium"><h4>📊 Indexation</h4><div class="metric">30-40% Tax Save</div><p>Inflation adjust karke tax. Actual profit par hi tax.</p></div>
+<div class="insight-card premium"><h4>🛡️ Tangible</h4><div class="metric">Zero Risk of Zero</div><p>Stocks zero ho sakte hain, land kabhi nahi. Physical asset.</p></div>
+</div>
+
+<h3 style="margin-top:25px">📜 Sharma Family - 60 Year Journey</h3>
+<div class="master-plan-timeline">
+<div class="timeline-item"><div class="timeline-year">📅 1966 - Gen 1</div><div class="timeline-desc">₹5,000 investment. Jagatpura 200 sqyrd plot. "Door hai" log kehte the.</div></div>
+<div class="timeline-item"><div class="timeline-year">📅 1986 - 20 Yrs</div><div class="timeline-desc">₹50,000 value. 10x growth. Rental start ₹500/month.</div></div>
+<div class="timeline-item"><div class="timeline-year">📅 2006 - 40 Yrs</div><div class="timeline-desc">₹15 Lakh value. 3000x from start. Education fund bana.</div></div>
+<div class="timeline-item"><div class="timeline-year">📅 2026 - 60 Yrs</div><div class="timeline-desc">₹1.5 Cr value. 300,000x from start. Family legacy established.</div></div>
+<div class="timeline-item"><div class="timeline-year">🔮 2056 - 90 Yrs</div><div class="timeline-desc">₹12 Cr projected. Multiple properties. 4th gen financially free.</div></div>
+<div class="timeline-item"><div class="timeline-year">🔮 2086 - 120 Yrs</div><div class="timeline-desc">₹100+ Cr dynasty. Real estate empire. Generational wealth.</div></div>
+</div>
+</div>
+</div>
+
+<!-- ============ BUTTERFLY TAB ============ -->
+<div id="tab-butterfly" class="tab-content">
+<div class="butterfly-section">
+<h2>🦋 The Butterfly Effect - World Shaking Silence</h2>
+<div class="butterfly-quote">"Ajmeri Gate ki ek chhoti si zameen, kal ko pure brahmand ki virasat ban sakti hai. Ek faisla, jo aaj liya jayega, 60 saal baad ki kahani likhega."</div>
+<div class="butterfly-quote">"A tiny plot at Ajmeri Gate today may become the foundation of a dynasty. One decision today writes the story of 60 years hence. This city, this land, this silence - everything speaks."</div>
+
+<h3 style="color:var(--gold);margin-top:20px">🌊 Silent Signals - World Shaking Moments</h3>
+<div class="butterfly-grid">
+<div class="butterfly-item"><h4>🤫 The Silence Before Growth</h4><p>1996 me Jagatpura shant tha. 2026 me hottest corridor. Jo aaj shant hai, kal ka gold mine hai.</p></div>
+<div class="butterfly-item"><h4>👁️ Sense of Senses</h4><p>Experienced investor hawa ka rukh sunta hai. Construction ki aahat samajhta hai. Yeh sixth sense hai.</p></div>
+<div class="butterfly-item"><h4>🦋 Butterfly Wings</h4><p>Ek chhoti road, kal ko 300ft highway. Ek school, kal ko university. Butterfly effects shape cities.</p></div>
+<div class="butterfly-item"><h4>🎭 The Unspoken Truth</h4><p>Builders chupchap land acquire karte hain. Unki khamoshi me future ki awaaz hai.</p></div>
+<div class="butterfly-item"><h4>🌅 Dawn Before Sunrise</h4><p>Har great investment ka dark phase hota hai. Jo andhere me khada rehta hai, wahi sunrise dekhta hai.</p></div>
+<div class="butterfly-item"><h4>🕉️ Ajmeri Gate Spirit</h4><p>Yeh gate sadiyon se khada hai. Iske aage-piche history hai, aage future. Jo yahan invest karta hai, wo legacy banata hai.</p></div>
+<div class="butterfly-item"><h4>🌍 World Shaking</h4><p>Jaipur ki ek decision, global real estate market ko affect karti hai. Local action, global impact.</p></div>
+<div class="butterfly-item"><h4>💎 60 Year Vision</h4><p>Aaj ka chhota faisla, 2086 me century-old legacy. Yeh hai real butterfly effect.</p></div>
+</div>
+
+<div class="butterfly-quote" style="margin-top:20px">"Real estate sirf zameen ka sauda nahi - yeh waqt, legacy, aur brahmand ka sauda hai. Ajmeri Gate se shuru hokar, pure world tak failna - yeh hai asli butterfly effect. Invest with patience, watch with silence, profit with wisdom, build with legacy."</div>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Ajmeri Gate Radial Intelligence Platform | 60-Year Vision 2026-2086</p>
+<p style="margin-top:8px">🗺️ "Ek bindu se brahmand tak - Ajmeri Gate se world tak" 🗺️</p>
+<p style="margin-top:8px;font-size:0.72rem;opacity:0.7">⚠️ Disclaimer: Verify with authorities. Past performance ≠ future returns. Consult experts.</p>
+</footer>
+</div>
+
+<script>
+// TAB NAVIGATION
+document.querySelectorAll('.nav-tab').forEach(tab=>{
+tab.addEventListener('click',function(){
+document.querySelectorAll('.nav-tab').forEach(t=>t.classList.remove('active'));
+this.classList.add('active');
+document.querySelectorAll('.tab-content').forEach(c=>c.classList.remove('active'));
+document.getElementById('tab-'+this.dataset.tab).classList.add('active');
+window.scrollTo({top:0,behavior:'smooth'});
+});
+});
+
+// REPORT TABS
+document.querySelectorAll('.report-tab').forEach(tab=>{
+tab.addEventListener('click',function(){
+document.querySelectorAll('.report-tab').forEach(t=>t.classList.remove('active'));
+this.classList.add('active');
+document.querySelectorAll('.report-content').forEach(c=>c.classList.remove('active'));
+document.getElementById('report-'+this.dataset.report).classList.add('active');
+});
+});
+
+// FORMAT CURRENCY
+function formatCurrency(num){
+if(num>=10000000)return '₹'+(num/10000000).toFixed(2)+' Cr';
+if(num>=100000)return '₹'+(num/100000).toFixed(2)+' Lakh';
+return '₹'+Math.round(num).toLocaleString('en-IN');
+}
+
+// DISTANCE-BASED ROI CALCULATOR
+function calculateDistanceROI(){
+const distance=parseFloat(document.getElementById('distCalc').value);
+const investment=parseFloat(document.getElementById('distInvest').value);
+const years=parseFloat(document.getElementById('distYears').value);
+const type=document.getElementById('distType').value;
+
+// CAGR based on distance and type
+let cagr;
+if(distance<=5)cagr=type==='commercial'?16:14;
+else if(distance<=10)cagr=type==='commercial'?19:17;
+else if(distance<=20)cagr=type==='commercial'?23:21;
+else if(distance<=35)cagr=type==='commercial'?27:25;
+else if(distance<=50)cagr=type==='agricultural'?32:29;
+else cagr=type==='agricultural'?35:30;
+
+const futureValue=investment*Math.pow(1+cagr/100,years);
+const profit=futureValue-investment;
+const multiple=futureValue/investment;
+
+// Rental estimate
+let rentalYield=type==='commercial'?7:type==='industrial'?6:type==='plot'?2:3;
+const monthlyRental=(investment*rentalYield/100)/12;
+
+document.getElementById('distCAGR').textContent=cagr+'%';
+document.getElementById('distFuture').textContent=formatCurrency(Math.round(futureValue));
+document.getElementById('distProfit').textContent=formatCurrency(Math.round(profit));
+document.getElementById('distMultiple').textContent=multiple.toFixed(1)+'x';
+document.getElementById('distRental').textContent=formatCurrency(Math.round(monthlyRental));
+document.getElementById('distYield').textContent=rentalYield+'%';
+document.getElementById('distResult').style.display='block';
+}
+
+// LOAN CALCULATOR
+function calculateLoan(){
+const P=parseFloat(document.getElementById('loanAmount').value);
+const annualRate=parseFloat(document.getElementById('interestRate').value);
+const n=parseFloat(document.getElementById('loanTenure').value);
+const r=annualRate/12/100;
+const months=n*12;
+const emi=(P*r*Math.pow(1+r,months))/(Math.pow(1+r,months)-1);
+const totalPayment=emi*months;
+const totalInterest=totalPayment-P;
+document.getElementById('emiAmount').textContent=formatCurrency(Math.round(emi));
+document.getElementById('totalInterest').textContent=formatCurrency(Math.round(totalInterest));
+document.getElementById('totalPayment').textContent=formatCurrency(Math.round(totalPayment));
+document.getElementById('loanResult').style.display='block';
+}
+
+// COMPOUND CALCULATOR
+function calculateCompound(){
+const initial=parseFloat(document.getElementById('compoundInitial').value);
+const rate=parseFloat(document.getElementById('compoundRate').value)/100;
+const years=parseFloat(document.getElementById('compoundYears').value);
+const monthly=parseFloat(document.getElementById('compoundMonthly').value);
+
+const fvInitial=initial*Math.pow(1+rate,years);
+const monthlyRate=rate/12;
+const months=years*12;
+const fvSIP=monthly*((Math.pow(1+monthlyRate,months)-1)/monthlyRate)*(1+monthlyRate);
+const final=fvInitial+fvSIP;
+const invested=initial+(monthly*months);
+const created=final-invested;
+const multiple=final/invested;
+
+document.getElementById('compoundFinal').textContent=formatCurrency(Math.round(final));
+document.getElementById('compoundInvested').textContent=formatCurrency(Math.round(invested));
+document.getElementById('compoundCreated').textContent=formatCurrency(Math.round(created));
+document.getElementById('compoundMultiple').textContent=multiple.toFixed(1)+'x';
+document.getElementById('compoundResult').style.display='block';
+}
+
+// HIGHWAY CALCULATOR
+function calculateHighway(){
+const highway=document.getElementById('highwayCalc').value;
+const distance=parseFloat(document.getElementById('highwayDist').value);
+const investment=parseFloat(document.getElementById('highwayInvest').value);
+const years=parseFloat(document.getElementById('highwayYears').value);
+
+const highwayData={
+'jagatpura':{cagr:22,boost:35,grade:'A+'},
+'ajmer':{cagr:20,boost:30,grade:'A'},
+'delhi':{cagr:25,boost:40,grade:'A+'},
+'tonk':{cagr:20,boost:32,grade:'A'},
+'amer':{cagr:22,boost:28,grade:'A'},
+'airport':{cagr:25,boost:45,grade:'A+'}
+};
+
+const data=highwayData[highway];
+const futureValue=investment*Math.pow(1+data.cagr/100,years);
+
+document.getElementById('highwayCAGR').textContent=data.cagr+'%';
+document.getElementById('highwayFuture').textContent=formatCurrency(Math.round(futureValue));
+document.getElementById('highwayBoost').textContent='+'+data.boost+'% Infrastructure Boost';
+document.getElementById('highwayGrade').textContent=data.grade+' Grade';
+document.getElementById('highwayResult').style.display='block';
+}
+
+// INIT
+window.addEventListener('load',()=>{
+console.log('🗺️ Ajmeri Gate Radial Intelligence Platform Loaded!');
+console.log('📊 17 modules active with 60-year vision');
+console.log('🛣️ 12 existing + 8 proposed 300ft roads');
+console.log('🎯 8 directions analyzed from center point');
+});
+</script>
+
+</body>
+</html>
